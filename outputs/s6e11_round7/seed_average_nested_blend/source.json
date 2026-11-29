@@ -1,0 +1,26 @@
+{
+  "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round6\\lightgbm_seed_average_nested_blend": [
+    "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round6\\lightgbm_seed_average_nested_blend\\oof.csv",
+    "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round6\\lightgbm_seed_average_nested_blend\\test_pred.csv",
+    "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round6\\lightgbm_seed_average_nested_blend\\params.json",
+    "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round6\\lightgbm_seed_average_nested_blend\\metrics.json"
+  ],
+  "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round6\\lightgbm_seed_average": [
+    "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round6\\lightgbm_seed_average\\oof.csv",
+    "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round6\\lightgbm_seed_average\\test_pred.csv"
+  ],
+  "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round2\\catboost_4000": [
+    "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round2\\catboost_4000\\oof.csv",
+    "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round2\\catboost_4000\\test_pred.csv"
+  ],
+  "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round4\\nested_weighted_blend": [
+    "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round4\\nested_weighted_blend\\oof.csv",
+    "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round4\\nested_weighted_blend\\test_pred.csv"
+  ],
+  "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\lightgbm_baseline": [
+    "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\lightgbm_baseline\\folds.csv"
+  ],
+  "D:\\personalproject\\kaggle-s6e11-fraud\\data\\raw": [
+    "D:\\personalproject\\kaggle-s6e11-fraud\\data\\raw\\sample_submission.csv"
+  ]
+}

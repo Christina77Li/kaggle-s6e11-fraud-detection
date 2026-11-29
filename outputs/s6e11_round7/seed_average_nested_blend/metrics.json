@@ -1,0 +1,34 @@
+{
+  "oof_auc": 0.9472562279594042,
+  "fold_auc": [
+    0.9457625042805833,
+    0.9489324270371893,
+    0.9516827209983331,
+    0.9476141368218649,
+    0.9425459815980518
+  ],
+  "fold_best_iteration": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "fold_fit_seconds": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "test_weight_lightgbm": 0.8600000000000001,
+  "test_weight_catboost": 0.1399999999999999,
+  "test_spearman": 0.9997294990683765,
+  "top_one_percent_size": 3000,
+  "top_one_percent_overlap": 2955,
+  "top_one_percent_overlap_fraction": 0.985,
+  "top_one_percent_rounding": "ceil; ties by ascending id",
+  "missing": {
+    "training": "Rebuilt from archived predictions; no fit."
+  }
+}

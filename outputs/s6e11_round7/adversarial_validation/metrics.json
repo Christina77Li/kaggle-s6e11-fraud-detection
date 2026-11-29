@@ -1,0 +1,109 @@
+{
+  "oof_auc": 0.5022539503652663,
+  "fold_auc": [
+    0.501032030095514,
+    0.5022136155596282,
+    0.5017031160432814,
+    0.502711436515213,
+    0.5041791026944131
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "auc": 0.501032030095514,
+      "best_iteration": 200,
+      "fit_seconds": 6.5802277000038885
+    },
+    {
+      "fold": 2,
+      "auc": 0.5022136155596282,
+      "best_iteration": 17,
+      "fit_seconds": 3.24453490000451
+    },
+    {
+      "fold": 3,
+      "auc": 0.5017031160432814,
+      "best_iteration": 3,
+      "fit_seconds": 2.5626521999947727
+    },
+    {
+      "fold": 4,
+      "auc": 0.502711436515213,
+      "best_iteration": 39,
+      "fit_seconds": 2.986663600022439
+    },
+    {
+      "fold": 5,
+      "auc": 0.5041791026944131,
+      "best_iteration": 54,
+      "fit_seconds": 3.2926748000318184
+    }
+  ],
+  "fold_best_iteration": [
+    200,
+    17,
+    3,
+    39,
+    54
+  ],
+  "fold_fit_seconds": [
+    6.5802277000038885,
+    3.24453490000451,
+    2.5626521999947727,
+    2.986663600022439,
+    3.2926748000318184
+  ],
+  "total_fit_seconds": 18.66675320005743,
+  "gain_top10": [
+    {
+      "feature": "hours_since_last_txn",
+      "gain": 8089.018530249596,
+      "gain_share": 0.10584096229801032
+    },
+    {
+      "feature": "account_balance_usd",
+      "gain": 7754.953326225281,
+      "gain_share": 0.10146987790353265
+    },
+    {
+      "feature": "distance_from_home_km",
+      "gain": 7692.457738041878,
+      "gain_share": 0.10065215283985829
+    },
+    {
+      "feature": "merchant_risk_score",
+      "gain": 7297.317146897316,
+      "gain_share": 0.09548192603751536
+    },
+    {
+      "feature": "amount_usd",
+      "gain": 6931.005793213844,
+      "gain_share": 0.0906889161031755
+    },
+    {
+      "feature": "velocity_score",
+      "gain": 6792.4250918626785,
+      "gain_share": 0.0888756535012801
+    },
+    {
+      "feature": "customer_age",
+      "gain": 5656.882012963295,
+      "gain_share": 0.07401761210205392
+    },
+    {
+      "feature": "merchant_category",
+      "gain": 4511.851154923439,
+      "gain_share": 0.05903542762285538
+    },
+    {
+      "feature": "card_age_months",
+      "gain": 4289.993256807327,
+      "gain_share": 0.056132522487675945
+    },
+    {
+      "feature": "time_of_day_hour",
+      "gain": 4018.932191848755,
+      "gain_share": 0.052585817303424924
+    }
+  ]
+}
