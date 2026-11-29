@@ -25,10 +25,10 @@
 
 | 项目 | 内容 |
 |---|---|
-| 版本 | tuned_blend |
-| OOF AUC | 0.947037 |
-| Public LB | 0.94740 |
-| 提交文件 | `outputs/s6e11_followup/tuned_blend/submission.csv` |
+| 版本 | nested_weighted_blend |
+| OOF AUC | 0.947214 |
+| Public LB | 0.94744 |
+| 提交文件 | `outputs/s6e11_round4/nested_weighted_blend/submission.csv` |
 
 ### 本地冠军
 
@@ -46,6 +46,7 @@
 |---|---|---:|---:|---|
 | 2026-11-26 | LightGBM 基线 + CatBoost（700 轮）50/50 概率融合 | 0.946391 | 0.94681 | `outputs/rank_blend_diagnostics/probability_blend_submission.csv` |
 | 2026-11-30 | 调参 LightGBM + 补训 CatBoost（4,000 轮上限）50/50 概率融合 | 0.947037 | 0.94740 | `outputs/s6e11_followup/tuned_blend/submission.csv` |
+| 日期未提供 | 调参 LightGBM + 补训 CatBoost 嵌套加权融合 | 0.947214 | 0.94744 | `outputs/s6e11_round4/nested_weighted_blend/submission.csv` |
 
 ---
 
@@ -57,6 +58,7 @@
 - 不修改分折文件 `outputs/lightgbm_baseline/folds.csv`。
 - 不在 prompt 没有要求时自行调参、加特征或换模型。
 - 不报告没有实际运行或没有核对过的数字，不推测结果。
+- 新建的目录和文件必须继承上级目录的权限，不要设置独立的访问控制。每轮结束前，对本轮新建的目录执行 `icacls <目录> /reset /T`，并确认结果中包含 Authenticated Users。
 
 ---
 
@@ -145,6 +147,8 @@
 - ID 与 `sample_submission.csv` 逐行一致
 - 预测值均为 `[0,1]` 内的有限数值
 - 测试预测与 OOF 使用同一个融合公式和权重
+
+- 每轮结束、汇报之前执行 git commit，message 格式为 `round<N>: <一句话结论>`。不要 push，不要修改 .gitignore。
 
 ---
 

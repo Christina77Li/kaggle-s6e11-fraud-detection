@@ -1,0 +1,8 @@
+{
+  "winner": null,
+  "reason": "No candidate passed the paired bootstrap against the local champion.",
+  "effective_groups": [],
+  "combination_run": false,
+  "local_champion_at_start": "D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round4/nested_weighted_blend",
+  "single_model_gate": "positive lower CI versus both tuned baseline and local champion"
+}
