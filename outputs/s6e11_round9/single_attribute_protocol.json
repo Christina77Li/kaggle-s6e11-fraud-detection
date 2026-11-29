@@ -1,0 +1,565 @@
+{
+  "folds": "outputs\\lightgbm_baseline\\folds.csv",
+  "train_rows": 699960,
+  "test_rows": 299984,
+  "train_frauds": 11689,
+  "evaluated": 44,
+  "skipped": [
+    {
+      "field": "amount_usd",
+      "attribute": "n_decimals",
+      "train_distinct": 2,
+      "test_distinct": 3,
+      "train_values": [
+        "1",
+        "2"
+      ],
+      "test_values": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "field": "amount_usd",
+      "attribute": "is_integer_valued",
+      "train_distinct": 2,
+      "test_distinct": 2,
+      "train_values": [
+        "False",
+        "True"
+      ],
+      "test_values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "field": "hours_since_last_txn",
+      "attribute": "n_decimals",
+      "train_distinct": 2,
+      "test_distinct": 2,
+      "train_values": [
+        "1",
+        "2"
+      ],
+      "test_values": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "field": "hours_since_last_txn",
+      "attribute": "is_integer_valued",
+      "train_distinct": 2,
+      "test_distinct": 2,
+      "train_values": [
+        "False",
+        "True"
+      ],
+      "test_values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "field": "txn_count_last_24h",
+      "attribute": "n_decimals",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "0"
+      ],
+      "test_values": [
+        "0"
+      ]
+    },
+    {
+      "field": "txn_count_last_24h",
+      "attribute": "frac_str",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        ""
+      ],
+      "test_values": [
+        ""
+      ]
+    },
+    {
+      "field": "txn_count_last_24h",
+      "attribute": "str_len",
+      "train_distinct": 2,
+      "test_distinct": 2,
+      "train_values": [
+        "1",
+        "2"
+      ],
+      "test_values": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "field": "txn_count_last_24h",
+      "attribute": "is_integer_valued",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "True"
+      ],
+      "test_values": [
+        "True"
+      ]
+    },
+    {
+      "field": "distance_from_home_km",
+      "attribute": "n_decimals",
+      "train_distinct": 2,
+      "test_distinct": 2,
+      "train_values": [
+        "1",
+        "2"
+      ],
+      "test_values": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "field": "distance_from_home_km",
+      "attribute": "is_integer_valued",
+      "train_distinct": 2,
+      "test_distinct": 2,
+      "train_values": [
+        "False",
+        "True"
+      ],
+      "test_values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "field": "card_age_months",
+      "attribute": "n_decimals",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "0"
+      ],
+      "test_values": [
+        "0"
+      ]
+    },
+    {
+      "field": "card_age_months",
+      "attribute": "frac_str",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        ""
+      ],
+      "test_values": [
+        ""
+      ]
+    },
+    {
+      "field": "card_age_months",
+      "attribute": "str_len",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "2"
+      ],
+      "test_values": [
+        "2"
+      ]
+    },
+    {
+      "field": "card_age_months",
+      "attribute": "is_integer_valued",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "True"
+      ],
+      "test_values": [
+        "True"
+      ]
+    },
+    {
+      "field": "customer_age",
+      "attribute": "n_decimals",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "0"
+      ],
+      "test_values": [
+        "0"
+      ]
+    },
+    {
+      "field": "customer_age",
+      "attribute": "frac_str",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        ""
+      ],
+      "test_values": [
+        ""
+      ]
+    },
+    {
+      "field": "customer_age",
+      "attribute": "str_len",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "2"
+      ],
+      "test_values": [
+        "2"
+      ]
+    },
+    {
+      "field": "customer_age",
+      "attribute": "is_integer_valued",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "True"
+      ],
+      "test_values": [
+        "True"
+      ]
+    },
+    {
+      "field": "account_balance_usd",
+      "attribute": "n_decimals",
+      "train_distinct": 2,
+      "test_distinct": 2,
+      "train_values": [
+        "1",
+        "2"
+      ],
+      "test_values": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "field": "account_balance_usd",
+      "attribute": "is_integer_valued",
+      "train_distinct": 2,
+      "test_distinct": 2,
+      "train_values": [
+        "False",
+        "True"
+      ],
+      "test_values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "field": "cvv_retry_count",
+      "attribute": "n_decimals",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "0"
+      ],
+      "test_values": [
+        "0"
+      ]
+    },
+    {
+      "field": "cvv_retry_count",
+      "attribute": "frac_str",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        ""
+      ],
+      "test_values": [
+        ""
+      ]
+    },
+    {
+      "field": "cvv_retry_count",
+      "attribute": "str_len",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "1"
+      ],
+      "test_values": [
+        "1"
+      ]
+    },
+    {
+      "field": "cvv_retry_count",
+      "attribute": "is_integer_valued",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "True"
+      ],
+      "test_values": [
+        "True"
+      ]
+    },
+    {
+      "field": "velocity_score",
+      "attribute": "n_decimals",
+      "train_distinct": 1,
+      "test_distinct": 2,
+      "train_values": [
+        "1"
+      ],
+      "test_values": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "field": "velocity_score",
+      "attribute": "str_len",
+      "train_distinct": 2,
+      "test_distinct": 3,
+      "train_values": [
+        "3",
+        "4"
+      ],
+      "test_values": [
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "field": "velocity_score",
+      "attribute": "is_integer_valued",
+      "train_distinct": 2,
+      "test_distinct": 2,
+      "train_values": [
+        "False",
+        "True"
+      ],
+      "test_values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "field": "merchant_risk_score",
+      "attribute": "n_decimals",
+      "train_distinct": 2,
+      "test_distinct": 1,
+      "train_values": [
+        "1",
+        "2"
+      ],
+      "test_values": [
+        "1"
+      ]
+    },
+    {
+      "field": "merchant_risk_score",
+      "attribute": "is_integer_valued",
+      "train_distinct": 2,
+      "test_distinct": 2,
+      "train_values": [
+        "False",
+        "True"
+      ],
+      "test_values": [
+        "False",
+        "True"
+      ]
+    },
+    {
+      "field": "prior_disputes",
+      "attribute": "n_decimals",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "0"
+      ],
+      "test_values": [
+        "0"
+      ]
+    },
+    {
+      "field": "prior_disputes",
+      "attribute": "frac_str",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        ""
+      ],
+      "test_values": [
+        ""
+      ]
+    },
+    {
+      "field": "prior_disputes",
+      "attribute": "str_len",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "1"
+      ],
+      "test_values": [
+        "1"
+      ]
+    },
+    {
+      "field": "prior_disputes",
+      "attribute": "is_integer_valued",
+      "train_distinct": 1,
+      "test_distinct": 1,
+      "train_values": [
+        "True"
+      ],
+      "test_values": [
+        "True"
+      ]
+    }
+  ],
+  "numeric_controls": [
+    {
+      "field": "amount_usd",
+      "numeric_oof_auc": 0.5448494958612227,
+      "fold_directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "field": "hours_since_last_txn",
+      "numeric_oof_auc": 0.5682220575213044,
+      "fold_directions": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "field": "txn_count_last_24h",
+      "numeric_oof_auc": 0.6203096827060882,
+      "fold_directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "field": "distance_from_home_km",
+      "numeric_oof_auc": 0.5038733190708004,
+      "fold_directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "field": "card_age_months",
+      "numeric_oof_auc": 0.5019096488013488,
+      "fold_directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "field": "customer_age",
+      "numeric_oof_auc": 0.6247243997722314,
+      "fold_directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "field": "account_balance_usd",
+      "numeric_oof_auc": 0.5062529019486235,
+      "fold_directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "field": "cvv_retry_count",
+      "numeric_oof_auc": 0.7080826851378753,
+      "fold_directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "field": "velocity_score",
+      "numeric_oof_auc": 0.7107927599976092,
+      "fold_directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "field": "merchant_risk_score",
+      "numeric_oof_auc": 0.7489359267576935,
+      "fold_directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "field": "prior_disputes",
+      "numeric_oof_auc": 0.5321765104710385,
+      "fold_directions": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "smoothing": 10,
+  "prior": "mean fraud label in each fold training part",
+  "unseen": "fold training prior",
+  "max_values": 50,
+  "cap_ties": "sort by raw category text",
+  "zero_first_digit": "0 if all digits are zero",
+  "zero_attr_skip": "skip <= 2 distinct in train",
+  "raw_numeric_direction": "sign selected from training-only AUC; ties use increasing",
+  "shape": "literal CSV text; shorter decimal strings often reflect trimmed trailing zeros"
+}
