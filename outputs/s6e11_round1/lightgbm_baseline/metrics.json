@@ -1,0 +1,39 @@
+{
+  "oof_auc": 0.9455218921458324,
+  "fold_auc": [
+    0.9435925211439792,
+    0.9476105076335811,
+    0.9508008096023053,
+    0.9460019973212862,
+    0.9402257184838897
+  ],
+  "fold_best_iteration": [
+    313,
+    339,
+    279,
+    252,
+    460
+  ],
+  "fold_fit_seconds": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "total_fit_seconds": null,
+  "test_prediction": "test_pred.csv",
+  "historical_passed": null,
+  "original_oof_auc": 0.9455218921458324,
+  "original_fold_auc": [
+    0.9435925211439792,
+    0.9476105076335811,
+    0.9508008096023053,
+    0.9460019973212862,
+    0.9402257184838897
+  ],
+  "missing": {
+    "fold_fit_seconds": "原基线未记录训练耗时。",
+    "total_fit_seconds": "原产物未单独记录训练耗时合计。"
+  }
+}

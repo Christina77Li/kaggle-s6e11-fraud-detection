@@ -1,0 +1,14 @@
+{
+  "original_dir": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_followup\\risk_count_blend",
+  "files": {
+    "oof_csv": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_followup\\risk_count_blend\\oof.csv",
+    "metrics": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_followup\\risk_count_blend\\metrics.json",
+    "folds": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\lightgbm_baseline\\folds.csv",
+    "labels": "D:\\personalproject\\kaggle-s6e11-fraud\\data\\raw\\train.csv",
+    "formula_source": "D:\\personalproject\\kaggle-s6e11-fraud\\run_s6e11_experiments.py",
+    "test_prediction": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_followup\\risk_count_blend\\test.csv",
+    "official_test": "D:\\personalproject\\kaggle-s6e11-fraud\\data\\raw\\test.csv",
+    "submission_csv": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_followup\\risk_count_blend\\submission.csv",
+    "template": "D:\\personalproject\\kaggle-s6e11-fraud\\data\\raw\\sample_submission.csv"
+  }
+}

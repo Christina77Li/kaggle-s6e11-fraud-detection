@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+catboost_info/
+*.csv
+!outputs/experiments_v2.csv
+!outputs/index.csv
+!outputs/lightgbm_baseline/folds.csv

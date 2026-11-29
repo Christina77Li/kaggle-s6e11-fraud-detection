@@ -1,0 +1,101 @@
+train: 699,960 rows, 26 columns; ['id', 'amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', 'merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt', 'is_fraud']
+test: 299,984 rows, 25 columns; ['id', 'amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', 'merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt']
+sample_submission: 299,984 rows, 2 columns; ['id', 'is_fraud']
+Target counts: {0: 688271, 1: 11689}; positive rate: 1.6699525687%
+Features (24, expected 24): ['amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', 'merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt']
+Categorical features: ['day_of_week', 'merchant_category', 'card_type', 'auth_method', 'channel', 'device_type']; unknown test values mapped to missing: {'day_of_week': 0, 'merchant_category': 0, 'card_type': 0, 'auth_method': 0, 'channel': 0, 'device_type': 0}
+Optuna trial 1/30 fold 1: 0.94443378, round 653
+Optuna trial 1/30 fold 2: 0.94835811, round 923
+Optuna trial 1/30 fold 3: 0.95123270, round 717
+Optuna trial 2/30 fold 1: 0.94500073, round 1304
+Optuna trial 2/30 fold 2: 0.94884750, round 1497
+Optuna trial 2/30 fold 3: 0.95145830, round 1289
+Optuna trial 3/30 fold 1: 0.94362744, round 569
+Optuna trial 3/30 fold 2: 0.94734237, round 496
+Optuna trial 3/30 fold 3: 0.95043162, round 431
+Optuna trial 4/30 fold 1: 0.94385466, round 723
+Optuna trial 4/30 fold 2: 0.94794108, round 774
+Optuna trial 4/30 fold 3: 0.95129938, round 987
+Optuna trial 5/30 fold 1: 0.94468451, round 693
+Optuna trial 5/30 fold 2: 0.94845044, round 886
+Optuna trial 5/30 fold 3: 0.95102939, round 702
+Optuna trial 6/30 fold 1: 0.94428657, round 995
+Optuna trial 6/30 fold 2: 0.94800856, round 737
+Optuna trial 6/30 fold 3: 0.95105704, round 909
+Optuna trial 7/30 fold 1: 0.94407643, round 1075
+Optuna trial 7/30 fold 2: 0.94831261, round 1060
+Optuna trial 7/30 fold 3: 0.95087184, round 697
+Optuna trial 8/30 fold 1: 0.94527309, round 1153
+Optuna trial 8/30 fold 2: 0.94886777, round 1271
+Optuna trial 8/30 fold 3: 0.95164058, round 1359
+Optuna trial 9/30 fold 1: 0.94391411, round 807
+Optuna trial 9/30 fold 2: 0.94801628, round 872
+Optuna trial 9/30 fold 3: 0.95102396, round 726
+Optuna trial 10/30 fold 1: 0.94388590, round 498
+Optuna trial 10/30 fold 2: 0.94818592, round 646
+Optuna trial 10/30 fold 3: 0.95107990, round 725
+Optuna trial 11/30 fold 1: 0.94530795, round 1365
+Optuna trial 11/30 fold 2: 0.94868936, round 1145
+Optuna trial 11/30 fold 3: 0.95127765, round 948
+Optuna trial 12/30 fold 1: 0.94481370, round 1227
+Optuna trial 12/30 fold 2: 0.94863429, round 1399
+Optuna trial 12/30 fold 3: 0.95092934, round 1070
+Optuna trial 13/30 fold 1: 0.94536116, round 1313
+Optuna trial 13/30 fold 2: 0.94876736, round 980
+Optuna trial 13/30 fold 3: 0.95155082, round 1291
+Optuna trial 14/30 fold 1: 0.94544841, round 1092
+Optuna trial 14/30 fold 2: 0.94879234, round 1000
+Optuna trial 14/30 fold 3: 0.95146205, round 1460
+Optuna trial 15/30 fold 1: 0.94527868, round 945
+Optuna trial 15/30 fold 2: 0.94867511, round 897
+Optuna trial 15/30 fold 3: 0.95134947, round 958
+Optuna trial 16/30 fold 1: 0.94503519, round 806
+Optuna trial 16/30 fold 2: 0.94819637, round 728
+Optuna trial 16/30 fold 3: 0.95144283, round 858
+Optuna trial 17/30 fold 1: 0.94508103, round 866
+Optuna trial 17/30 fold 2: 0.94856374, round 864
+Optuna trial 17/30 fold 3: 0.95118067, round 677
+Optuna trial 18/30 fold 1: 0.94472517, round 893
+Optuna trial 18/30 fold 2: 0.94890685, round 1460
+Optuna trial 18/30 fold 3: 0.95128134, round 1173
+Optuna trial 19/30 fold 1: 0.94514468, round 862
+Optuna trial 19/30 fold 2: 0.94865622, round 968
+Optuna trial 19/30 fold 3: 0.95129187, round 873
+Optuna trial 20/30 fold 1: 0.94467136, round 873
+Optuna trial 20/30 fold 2: 0.94838146, round 1135
+Optuna trial 20/30 fold 3: 0.95124427, round 1044
+Optuna trial 21/30 fold 1: 0.94538216, round 1233
+Optuna trial 21/30 fold 2: 0.94844135, round 913
+Optuna trial 21/30 fold 3: 0.95147417, round 1161
+Optuna trial 22/30 fold 1: 0.94536133, round 1630
+Optuna trial 22/30 fold 2: 0.94886994, round 1512
+Optuna trial 22/30 fold 3: 0.95146760, round 1465
+Optuna trial 23/30 fold 1: 0.94480998, round 861
+Optuna trial 23/30 fold 2: 0.94836751, round 912
+Optuna trial 23/30 fold 3: 0.95129120, round 818
+Optuna trial 24/30 fold 1: 0.94528604, round 877
+Optuna trial 24/30 fold 2: 0.94888458, round 1352
+Optuna trial 24/30 fold 3: 0.95126852, round 952
+Optuna trial 25/30 fold 1: 0.94495171, round 824
+Optuna trial 25/30 fold 2: 0.94883942, round 959
+Optuna trial 25/30 fold 3: 0.95151646, round 1090
+Optuna trial 26/30 fold 1: 0.94535734, round 1314
+Optuna trial 26/30 fold 2: 0.94871103, round 1035
+Optuna trial 26/30 fold 3: 0.95134588, round 1125
+Optuna trial 27/30 fold 1: 0.94512623, round 1095
+Optuna trial 27/30 fold 2: 0.94846634, round 804
+Optuna trial 27/30 fold 3: 0.95116411, round 814
+Optuna trial 28/30 fold 1: 0.94544842, round 1154
+Optuna trial 28/30 fold 2: 0.94901513, round 1409
+Optuna trial 28/30 fold 3: 0.95164488, round 1534
+Optuna trial 29/30 fold 1: 0.94544300, round 1104
+Optuna trial 29/30 fold 2: 0.94873351, round 1414
+Optuna trial 29/30 fold 3: 0.95158399, round 1486
+Optuna trial 30/30 fold 1: 0.94515793, round 1193
+Optuna trial 30/30 fold 2: 0.94869604, round 965
+Optuna trial 30/30 fold 3: 0.95122429, round 916
+lightgbm_tuned {'fold': 1, 'best_round': 1154, 'seconds': 20.36849660000007, 'auc': 0.9454484194710325}
+lightgbm_tuned {'fold': 2, 'best_round': 1409, 'seconds': 23.375075399992056, 'auc': 0.9490151308938218}
+lightgbm_tuned {'fold': 3, 'best_round': 1534, 'seconds': 25.403859899990493, 'auc': 0.9516448786318029}
+lightgbm_tuned {'fold': 4, 'best_round': 1219, 'seconds': 21.167251799997757, 'auc': 0.9475300875555346}
+lightgbm_tuned {'fold': 5, 'best_round': 1804, 'seconds': 29.321261699995375, 'auc': 0.942408324124993}

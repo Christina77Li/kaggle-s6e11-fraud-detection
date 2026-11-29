@@ -1,0 +1,15 @@
+{
+  "original_dir": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\catboost_blend",
+  "files": {
+    "oof_csv": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\catboost_blend\\blend_oof.csv",
+    "metrics": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\catboost_blend\\metrics.json",
+    "folds": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\lightgbm_baseline\\folds.csv",
+    "labels": "D:\\personalproject\\kaggle-s6e11-fraud\\data\\raw\\train.csv",
+    "weights": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\catboost_blend\\params.json",
+    "lightgbm_params": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\lightgbm_baseline\\params.json",
+    "test_prediction": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\catboost_blend\\blend_test.csv",
+    "official_test": "D:\\personalproject\\kaggle-s6e11-fraud\\data\\raw\\test.csv",
+    "submission_csv": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\rank_blend_diagnostics\\probability_blend_submission.csv",
+    "template": "D:\\personalproject\\kaggle-s6e11-fraud\\data\\raw\\sample_submission.csv"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "bootstrap_compute_seconds": 61.05590219999431,
+  "optuna_fold_group_gap": -0.0004871510654119726,
+  "nested_fold_weights": [
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.9
+  ],
+  "nested_test_weight": 0.8200000000000001,
+  "champion_at_start": "tuned_blend",
+  "winner": "lightgbm_risk_count"
+}

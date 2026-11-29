@@ -1,0 +1,9 @@
+{
+  "original_dir": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\rank_blend_diagnostics",
+  "files": {
+    "oof_csv": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\rank_blend_diagnostics\\rank_oof.csv",
+    "metrics": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\rank_blend_diagnostics\\metrics.json",
+    "folds": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\lightgbm_baseline\\folds.csv",
+    "labels": "D:\\personalproject\\kaggle-s6e11-fraud\\data\\raw\\train.csv"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "grid": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "weights_lgb_by_fold": [
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.9
+  ],
+  "weights_cat_by_fold": [
+    0.19999999999999996,
+    0.19999999999999996,
+    0.19999999999999996,
+    0.19999999999999996,
+    0.09999999999999998
+  ],
+  "test_weight_lgb": 0.8200000000000001,
+  "test_weight_cat": 0.17999999999999994,
+  "selection_objective": "pooled ROC AUC over the other four OOF folds",
+  "tie_break": "first on ascending grid",
+  "components": [
+    "outputs\\s6e11_round3\\lightgbm_risk_count",
+    "outputs\\s6e11_round2\\catboost_4000"
+  ],
+  "round4_bootstrap": {
+    "random_state": 42,
+    "replicates": 1000,
+    "paired": true,
+    "stratified": true
+  }
+}

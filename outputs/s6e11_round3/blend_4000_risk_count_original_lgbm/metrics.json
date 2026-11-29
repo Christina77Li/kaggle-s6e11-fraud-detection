@@ -1,0 +1,60 @@
+{
+  "oof_auc": 0.9465388199146583,
+  "fold_auc": [
+    0.944924200823479,
+    0.948041072915824,
+    0.9516552907978463,
+    0.946660959105225,
+    0.9418252894342907
+  ],
+  "fold_best_iteration": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "fold_fit_seconds": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "total_fit_seconds": 0.0,
+  "test_prediction": "test_pred.csv",
+  "historical_passed": null,
+  "original_oof_auc": 0.9465388199146583,
+  "original_fold_auc": [
+    0.944924200823479,
+    0.948041072915824,
+    0.9516552907978463,
+    0.946660959105225,
+    0.9418252894342907
+  ],
+  "missing": {
+    "fold_best_iteration": "融合没有独立训练轮次。",
+    "fold_fit_seconds": "融合没有逐折训练耗时。"
+  },
+  "round": 3,
+  "experiment": "blend_4000_risk_count_original_lgbm",
+  "description": "round2 OOF reassessment",
+  "fold1_auc": 0.944924200823479,
+  "fold2_auc": 0.948041072915824,
+  "fold3_auc": 0.9516552907978463,
+  "fold4_auc": 0.946660959105225,
+  "fold5_auc": 0.9418252894342907,
+  "delta_vs_champion": -0.0004980009371972072,
+  "bootstrap_mean": -0.0004980396514628767,
+  "ci_low": -0.0007147498913444295,
+  "ci_high": -0.00028496510404660557,
+  "folds_improved": 1,
+  "passed": false,
+  "fold1_delta": -0.0005220831157973782,
+  "fold2_delta": -0.0005674583885908469,
+  "fold3_delta": 9.85908769191024e-05,
+  "fold4_delta": -0.0007081733284913794,
+  "fold5_delta": -0.0006577748405105499,
+  "round3_fit_seconds": null,
+  "round3_notes": "Existing predictions only. Training measurements, if present, are historical."
+}

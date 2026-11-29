@@ -1,0 +1,62 @@
+{
+  "fold_best_iteration": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "fold_fit_seconds": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "total_fit_seconds": null,
+  "oof_auc": 0.94721366083715,
+  "fold_auc": [
+    0.9455792526530991,
+    0.948955771293675,
+    0.9517526077302482,
+    0.9475599196075136,
+    0.9425000636661541
+  ],
+  "round4_fit_seconds": null,
+  "missing": {
+    "round4_fit_seconds": "No model trained in round4."
+  },
+  "round3_vs_tuned_blend": {
+    "ci_low": 5.639552352299515e-05,
+    "ci_high": 0.0002952552059571511,
+    "folds_improved": 5,
+    "edge_pass": false
+  },
+  "comparisons": [
+    {
+      "round": 4,
+      "stage": "A",
+      "experiment": "nested_weighted_blend",
+      "reference": "lightgbm_risk_count",
+      "oof_auc": 0.94721366083715,
+      "delta_vs_champion": -3.912879866196928e-05,
+      "bootstrap_mean": -4.200206244749449e-05,
+      "ci_low": -0.00021454336564487861,
+      "ci_high": 0.000133703079173908,
+      "folds_improved": 3,
+      "passed": false,
+      "edge_pass": false,
+      "bootstrap_seconds": 21.42763329995796,
+      "fold1_auc": 0.9455792526530991,
+      "fold1_delta": -0.0003499660949362049,
+      "fold2_auc": 0.948955771293675,
+      "fold2_delta": -0.00010260224855795919,
+      "fold3_auc": 0.9517526077302482,
+      "fold3_delta": 1.0129412504111812e-05,
+      "fold4_auc": 0.9475599196075136,
+      "fold4_delta": 3.885220059862693e-05,
+      "fold5_auc": 0.9425000636661541,
+      "fold5_delta": 0.00015649942318896048
+    }
+  ]
+}

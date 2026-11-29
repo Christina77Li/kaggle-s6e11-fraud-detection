@@ -1,0 +1,14 @@
+{
+  "method": "arithmetic_probability_mean",
+  "weights": {
+    "lightgbm_baseline": 0.5,
+    "catboost_risk_count": 0.5
+  },
+  "random_seed": null,
+  "bootstrap": {
+    "random_state": 42,
+    "replicates": 1000,
+    "stratified": true,
+    "paired": true
+  }
+}

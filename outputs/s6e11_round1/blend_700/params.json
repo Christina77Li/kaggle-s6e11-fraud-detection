@@ -1,0 +1,8 @@
+{
+  "method": "arithmetic_probability_mean",
+  "weights": {
+    "lightgbm_baseline": 0.5,
+    "catboost_700": 0.5
+  },
+  "random_seed": null
+}

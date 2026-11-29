@@ -1,0 +1,109 @@
+LightGBM OOF reproduced: 0.945521892146
+                        flag  true_count  true_frauds  true_fraud_rate  false_fraud_rate  fraud_coverage
+      is_foreign_transaction       12098         1521         0.125723          0.014782        0.130122
+             is_new_merchant      106720         5052         0.047339          0.011188        0.432201
+                    used_vpn       23665         1550         0.065498          0.014992        0.132603
+         ip_country_mismatch       11312         1866         0.164958          0.014264        0.159637
+   billing_shipping_mismatch        9054         1176         0.129887          0.015216        0.100607
+is_ai_generated_scam_attempt        2299          350         0.152240          0.016253        0.029943
+CatBoost fold 1
+0:	test: 0.7532253	best: 0.7532253 (0)	total: 406ms	remaining: 27m 1s
+100:	test: 0.9386659	best: 0.9386659 (100)	total: 30.3s	remaining: 19m 28s
+200:	test: 0.9413447	best: 0.9413447 (200)	total: 58.5s	remaining: 18m 25s
+300:	test: 0.9423919	best: 0.9423965 (298)	total: 1m 32s	remaining: 18m 50s
+400:	test: 0.9430719	best: 0.9430853 (399)	total: 2m 4s	remaining: 18m 35s
+500:	test: 0.9435331	best: 0.9435348 (497)	total: 2m 38s	remaining: 18m 23s
+600:	test: 0.9437781	best: 0.9437870 (598)	total: 3m 17s	remaining: 18m 37s
+700:	test: 0.9439271	best: 0.9439452 (685)	total: 3m 57s	remaining: 18m 39s
+800:	test: 0.9440949	best: 0.9440964 (799)	total: 4m 34s	remaining: 18m 16s
+900:	test: 0.9442827	best: 0.9442860 (893)	total: 5m 8s	remaining: 17m 41s
+1000:	test: 0.9443143	best: 0.9443166 (996)	total: 5m 41s	remaining: 17m 4s
+1100:	test: 0.9443877	best: 0.9443893 (1098)	total: 6m 15s	remaining: 16m 28s
+1200:	test: 0.9443865	best: 0.9444269 (1121)	total: 6m 49s	remaining: 15m 55s
+Stopped by overfitting detector  (80 iterations wait)
+
+bestTest = 0.9444269079
+bestIteration = 1121
+
+Shrink model to first 1122 iterations.
+Fold 1: 0.944426908, round=1122, fit=408.72s
+CatBoost fold 2
+0:	test: 0.7607042	best: 0.7607042 (0)	total: 358ms	remaining: 23m 49s
+100:	test: 0.9416302	best: 0.9416302 (100)	total: 34.7s	remaining: 22m 18s
+200:	test: 0.9444010	best: 0.9444010 (200)	total: 1m 7s	remaining: 21m 19s
+300:	test: 0.9451754	best: 0.9451754 (300)	total: 1m 40s	remaining: 20m 39s
+400:	test: 0.9457796	best: 0.9457796 (400)	total: 2m 14s	remaining: 20m 7s
+500:	test: 0.9463039	best: 0.9463039 (500)	total: 2m 49s	remaining: 19m 44s
+600:	test: 0.9465417	best: 0.9465447 (599)	total: 3m 24s	remaining: 19m 13s
+700:	test: 0.9467034	best: 0.9467394 (692)	total: 3m 59s	remaining: 18m 45s
+800:	test: 0.9468818	best: 0.9468941 (789)	total: 4m 33s	remaining: 18m 11s
+900:	test: 0.9470088	best: 0.9470124 (896)	total: 5m 8s	remaining: 17m 41s
+1000:	test: 0.9471223	best: 0.9471223 (1000)	total: 5m 42s	remaining: 17m 6s
+1100:	test: 0.9472039	best: 0.9472373 (1078)	total: 6m 19s	remaining: 16m 39s
+1200:	test: 0.9472368	best: 0.9472698 (1155)	total: 6m 57s	remaining: 16m 13s
+1300:	test: 0.9472779	best: 0.9473158 (1285)	total: 7m 32s	remaining: 15m 38s
+Stopped by overfitting detector  (80 iterations wait)
+
+bestTest = 0.9473158474
+bestIteration = 1285
+
+Shrink model to first 1286 iterations.
+Fold 2: 0.947315847, round=1286, fit=472.70s
+CatBoost fold 3
+0:	test: 0.7611349	best: 0.7611349 (0)	total: 353ms	remaining: 23m 31s
+100:	test: 0.9458980	best: 0.9458980 (100)	total: 35.2s	remaining: 22m 39s
+200:	test: 0.9483014	best: 0.9483014 (200)	total: 1m 11s	remaining: 22m 35s
+300:	test: 0.9490317	best: 0.9490317 (300)	total: 1m 45s	remaining: 21m 38s
+400:	test: 0.9496436	best: 0.9496549 (398)	total: 2m 20s	remaining: 20m 56s
+500:	test: 0.9499950	best: 0.9499950 (500)	total: 2m 55s	remaining: 20m 28s
+600:	test: 0.9502277	best: 0.9502308 (598)	total: 3m 31s	remaining: 19m 57s
+700:	test: 0.9502648	best: 0.9502935 (660)	total: 4m 7s	remaining: 19m 23s
+Stopped by overfitting detector  (80 iterations wait)
+
+bestTest = 0.9502935063
+bestIteration = 660
+
+Shrink model to first 661 iterations.
+Fold 3: 0.950293506, round=661, fit=260.89s
+CatBoost fold 4
+0:	test: 0.7544916	best: 0.7544916 (0)	total: 360ms	remaining: 23m 58s
+100:	test: 0.9421592	best: 0.9421592 (100)	total: 34.7s	remaining: 22m 17s
+200:	test: 0.9441737	best: 0.9441853 (198)	total: 1m 9s	remaining: 21m 57s
+300:	test: 0.9448615	best: 0.9448615 (300)	total: 1m 42s	remaining: 21m 2s
+400:	test: 0.9453764	best: 0.9453764 (400)	total: 2m 18s	remaining: 20m 46s
+500:	test: 0.9457555	best: 0.9457797 (495)	total: 2m 54s	remaining: 20m 21s
+600:	test: 0.9459388	best: 0.9459572 (590)	total: 3m 32s	remaining: 20m 3s
+700:	test: 0.9461173	best: 0.9461450 (674)	total: 4m 7s	remaining: 19m 25s
+800:	test: 0.9462273	best: 0.9462378 (795)	total: 4m 42s	remaining: 18m 47s
+900:	test: 0.9463010	best: 0.9463062 (895)	total: 5m 17s	remaining: 18m 13s
+1000:	test: 0.9462248	best: 0.9463161 (929)	total: 5m 52s	remaining: 17m 35s
+Stopped by overfitting detector  (80 iterations wait)
+
+bestTest = 0.9463161272
+bestIteration = 929
+
+Shrink model to first 930 iterations.
+Fold 4: 0.946316127, round=930, fit=354.12s
+CatBoost fold 5
+0:	test: 0.7517270	best: 0.7517270 (0)	total: 375ms	remaining: 24m 59s
+100:	test: 0.9352349	best: 0.9352349 (100)	total: 34.6s	remaining: 22m 15s
+200:	test: 0.9386158	best: 0.9386158 (200)	total: 1m 8s	remaining: 21m 33s
+300:	test: 0.9395948	best: 0.9395995 (298)	total: 1m 42s	remaining: 20m 54s
+400:	test: 0.9402599	best: 0.9402599 (400)	total: 2m 15s	remaining: 20m 17s
+500:	test: 0.9407040	best: 0.9407090 (497)	total: 2m 49s	remaining: 19m 42s
+600:	test: 0.9409849	best: 0.9409941 (596)	total: 3m 23s	remaining: 19m 9s
+700:	test: 0.9411285	best: 0.9411285 (700)	total: 3m 59s	remaining: 18m 44s
+800:	test: 0.9412548	best: 0.9412591 (798)	total: 4m 33s	remaining: 18m 10s
+900:	test: 0.9414060	best: 0.9414064 (868)	total: 5m 7s	remaining: 17m 36s
+1000:	test: 0.9415541	best: 0.9415541 (1000)	total: 5m 40s	remaining: 17m 1s
+Stopped by overfitting detector  (80 iterations wait)
+
+bestTest = 0.9415632204
+bestIteration = 1005
+
+Shrink model to first 1006 iterations.
+Fold 5: 0.941563220, round=1006, fit=368.97s
+      model  oof_roc_auc  fit_seconds  fold_1_auc  fold_2_auc  fold_3_auc  fold_4_auc  fold_5_auc  fold_1_delta_vs_lightgbm  fold_2_delta_vs_lightgbm  fold_3_delta_vs_lightgbm  fold_4_delta_vs_lightgbm  fold_5_delta_vs_lightgbm
+   LightGBM     0.945522          NaN    0.943593    0.947611    0.950801    0.946002    0.940226                  0.000000                  0.000000                  0.000000                  0.000000                  0.000000
+   CatBoost     0.945919  1865.404108    0.944427    0.947316    0.950294    0.946316    0.941563                  0.000834                 -0.000295                 -0.000507                  0.000314                  0.001338
+50/50 blend     0.946525     0.000000    0.944829    0.948137    0.951497    0.946894    0.941692                  0.001236                  0.000527                  0.000696                  0.000892                  0.001466

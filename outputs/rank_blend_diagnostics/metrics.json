@@ -1,0 +1,46 @@
+{
+  "rank_method": "global OOF percentile rank, average ties, 50/50",
+  "overall": {
+    "probability_auc": 0.9463912028210519,
+    "rank_auc": 0.9464080728808071,
+    "delta_rank_vs_probability": 1.6870059755147437e-05,
+    "spearman": 0.9618881628603704
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "probability_auc": 0.944615443963608,
+      "rank_auc": 0.944582559261356,
+      "delta_rank_vs_probability": -3.288470225193407e-05,
+      "spearman": 0.965079475020322
+    },
+    {
+      "fold": 2,
+      "probability_auc": 0.9479214184538235,
+      "rank_auc": 0.9480569645968832,
+      "delta_rank_vs_probability": 0.00013554614305966162,
+      "spearman": 0.9605562137276814
+    },
+    {
+      "fold": 3,
+      "probability_auc": 0.9514967996711557,
+      "rank_auc": 0.9513362422686016,
+      "delta_rank_vs_probability": -0.0001605574025541623,
+      "spearman": 0.9616050881876407
+    },
+    {
+      "fold": 4,
+      "probability_auc": 0.9467918242789789,
+      "rank_auc": 0.9468122819636191,
+      "delta_rank_vs_probability": 2.045768464020714e-05,
+      "spearman": 0.9678113036588726
+    },
+    {
+      "fold": 5,
+      "probability_auc": 0.9414984356644905,
+      "rank_auc": 0.9416366104833106,
+      "delta_rank_vs_probability": 0.00013817481882005822,
+      "spearman": 0.957616168805742
+    }
+  ]
+}

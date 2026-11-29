@@ -1,0 +1,57 @@
+{
+  "oof_auc": 0.9459420287636988,
+  "fold_auc": [
+    0.944596320540954,
+    0.9471345619618836,
+    0.9506402615212963,
+    0.9458247077450097,
+    0.9417844610660993
+  ],
+  "fold_best_iteration": [
+    1169,
+    1128,
+    914,
+    747,
+    1319
+  ],
+  "fold_fit_seconds": [
+    392.4174733999971,
+    339.3306356000103,
+    284.63768329999584,
+    230.3655493999977,
+    391.22563329999684
+  ],
+  "total_fit_seconds": 1637.9769749999978,
+  "test_prediction": "test_pred.csv",
+  "historical_passed": null,
+  "original_oof_auc": 0.9459420287636988,
+  "original_fold_auc": [
+    0.944596320540954,
+    0.9471345619618836,
+    0.9506402615212963,
+    0.9458247077450097,
+    0.9417844610660993
+  ],
+  "missing": {},
+  "round": 3,
+  "experiment": "catboost_risk_count",
+  "description": "round2 OOF reassessment",
+  "fold1_auc": 0.944596320540954,
+  "fold2_auc": 0.9471345619618836,
+  "fold3_auc": 0.9506402615212963,
+  "fold4_auc": 0.9458247077450097,
+  "fold5_auc": 0.9417844610660993,
+  "delta_vs_champion": -0.0010947920881566597,
+  "bootstrap_mean": -0.0010954700360248442,
+  "ci_low": -0.0013249095420001743,
+  "ci_high": -0.0008639226765975422,
+  "folds_improved": 0,
+  "passed": false,
+  "fold1_delta": -0.0008499633983224397,
+  "fold2_delta": -0.0014739693425311895,
+  "fold3_delta": -0.0009164383996308478,
+  "fold4_delta": -0.001544424688706636,
+  "fold5_delta": -0.0006986032087019645,
+  "round3_fit_seconds": null,
+  "round3_notes": "Existing predictions only. Training measurements, if present, are historical."
+}

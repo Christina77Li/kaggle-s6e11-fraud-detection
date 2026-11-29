@@ -1,0 +1,8 @@
+{
+  "method": "arithmetic_probability_mean",
+  "weights": {
+    "lightgbm_risk_count": 0.5,
+    "catboost_risk_count": 0.5
+  },
+  "random_seed": null
+}

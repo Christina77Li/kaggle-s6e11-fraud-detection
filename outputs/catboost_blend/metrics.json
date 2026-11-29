@@ -1,0 +1,84 @@
+{
+  "comparison": [
+    {
+      "model": "LightGBM",
+      "oof_roc_auc": 0.9455218921458324,
+      "fit_seconds": null,
+      "fold_1_auc": 0.9435925211439792,
+      "fold_2_auc": 0.9476105076335811,
+      "fold_3_auc": 0.9508008096023053,
+      "fold_4_auc": 0.9460019973212862,
+      "fold_5_auc": 0.9402257184838897,
+      "fold_1_delta_vs_lightgbm": 0.0,
+      "fold_2_delta_vs_lightgbm": 0.0,
+      "fold_3_delta_vs_lightgbm": 0.0,
+      "fold_4_delta_vs_lightgbm": 0.0,
+      "fold_5_delta_vs_lightgbm": 0.0
+    },
+    {
+      "model": "CatBoost",
+      "oof_roc_auc": 0.9456096396256537,
+      "fit_seconds": 1080.0302142,
+      "fold_1_auc": 0.9439452475769058,
+      "fold_2_auc": 0.9467394403018601,
+      "fold_3_auc": 0.9502935062523892,
+      "fold_4_auc": 0.946145005361318,
+      "fold_5_auc": 0.9411279539557424,
+      "fold_1_delta_vs_lightgbm": 0.0003527264329266089,
+      "fold_2_delta_vs_lightgbm": -0.0008710673317210427,
+      "fold_3_delta_vs_lightgbm": -0.0005073033499161106,
+      "fold_4_delta_vs_lightgbm": 0.0001430080400317557,
+      "fold_5_delta_vs_lightgbm": 0.0009022354718527525
+    },
+    {
+      "model": "50/50 blend",
+      "oof_roc_auc": 0.9463912028210519,
+      "fit_seconds": 0.0,
+      "fold_1_auc": 0.944615443963608,
+      "fold_2_auc": 0.9479214184538235,
+      "fold_3_auc": 0.9514967996711557,
+      "fold_4_auc": 0.9467918242789789,
+      "fold_5_auc": 0.9414984356644905,
+      "fold_1_delta_vs_lightgbm": 0.001022922819628791,
+      "fold_2_delta_vs_lightgbm": 0.0003109108202423716,
+      "fold_3_delta_vs_lightgbm": 0.0006959900688504606,
+      "fold_4_delta_vs_lightgbm": 0.0007898269576926964,
+      "fold_5_delta_vs_lightgbm": 0.0012727171806008464
+    }
+  ],
+  "catboost_folds": [
+    {
+      "fold": 1,
+      "best_round": 686,
+      "fit_seconds": 238.11974439999904,
+      "roc_auc": 0.9439452475769058
+    },
+    {
+      "fold": 2,
+      "best_round": 693,
+      "fit_seconds": 233.08639389999735,
+      "roc_auc": 0.9467394403018601
+    },
+    {
+      "fold": 3,
+      "best_round": 661,
+      "fit_seconds": 200.50402480000048,
+      "roc_auc": 0.9502935062523892
+    },
+    {
+      "fold": 4,
+      "best_round": 675,
+      "fit_seconds": 196.3438857000001,
+      "roc_auc": 0.946145005361318
+    },
+    {
+      "fold": 5,
+      "best_round": 699,
+      "fit_seconds": 211.97616540000308,
+      "roc_auc": 0.9411279539557424
+    }
+  ],
+  "blend_compute_seconds": 0.009427199998754077,
+  "lightgbm_fit_time_status": "not recorded in the existing baseline",
+  "lightgbm_gain_status": "no fold models or gain artifacts in the existing baseline"
+}

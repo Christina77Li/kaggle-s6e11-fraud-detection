@@ -1,0 +1,15 @@
+﻿round,experiment,normalized_dir,original_dir,oof_auc,has_test_pred,submission_path,submitted,public_lb,missing_items
+1,lightgbm_baseline,outputs/s6e11_round1/lightgbm_baseline,outputs/lightgbm_baseline,0.945522,True,outputs/s6e11_round1/lightgbm_baseline/submission.csv,未提交,,fold_fit_seconds; total_fit_seconds
+1,catboost_700,outputs/s6e11_round1/catboost_700,outputs/catboost_blend,0.945610,True,,未提交,,
+1,blend_700,outputs/s6e11_round1/blend_700,outputs/catboost_blend,0.946391,True,outputs/s6e11_round1/blend_700/submission.csv,已提交,0.94681,fold_best_iteration; fold_fit_seconds
+1,rank_blend_700,outputs/s6e11_round1/rank_blend_700,outputs/rank_blend_diagnostics,0.946408,False,,未提交,,test_pred.csv; fold_best_iteration; fold_fit_seconds; total_fit_seconds
+2,catboost_4000,outputs/s6e11_round2/catboost_4000,outputs/catboost_4000,0.945919,True,,未提交,,
+2,blend_4000_original_lgbm,outputs/s6e11_round2/blend_4000_original_lgbm,outputs/catboost_4000,0.946525,True,,未提交,,fold_best_iteration; fold_fit_seconds
+2,catboost_risk_count,outputs/s6e11_round2/catboost_risk_count,outputs/catboost_4000_risk_count,0.945942,True,,未提交,,
+2,blend_4000_risk_count_original_lgbm,outputs/s6e11_round2/blend_4000_risk_count_original_lgbm,outputs/catboost_4000_risk_count,0.946539,True,,未提交,,fold_best_iteration; fold_fit_seconds
+2,lightgbm_tuned,outputs/s6e11_round2/lightgbm_tuned,outputs/s6e11_followup/lightgbm_tuned,0.947156,True,,未提交,,total_fit_seconds
+2,lightgbm_risk_count,outputs/s6e11_round2/lightgbm_risk_count,outputs/s6e11_followup/lightgbm_risk_count,0.947253,True,,未提交,,total_fit_seconds
+2,xgboost_risk_count,outputs/s6e11_round2/xgboost_risk_count,outputs/s6e11_followup/xgboost_risk_count,0.946565,True,,未提交,,total_fit_seconds
+2,tuned_blend,outputs/s6e11_round2/tuned_blend,outputs/s6e11_followup/tuned_blend,0.947037,True,outputs/s6e11_round2/tuned_blend/submission.csv,已提交,0.94740,fold_best_iteration; fold_fit_seconds; total_fit_seconds
+2,risk_count_blend,outputs/s6e11_round2/risk_count_blend,outputs/s6e11_followup/risk_count_blend,0.947090,True,outputs/s6e11_round2/risk_count_blend/submission.csv,未提交,,fold_best_iteration; fold_fit_seconds; total_fit_seconds
+2,three_model_blend,outputs/s6e11_round2/three_model_blend,outputs/s6e11_followup/three_model_blend,0.947181,True,outputs/s6e11_round2/three_model_blend/submission.csv,未提交,,fold_best_iteration; fold_fit_seconds; total_fit_seconds

@@ -1,0 +1,21 @@
+Waiting for PID 34924: D:\personalproject\kaggle-s6e11-fraud\outputs\catboost_4000\metrics.json
+Waiting for PID 27788: D:\personalproject\kaggle-s6e11-fraud\outputs\s6e11_followup\lightgbm_tuned\metrics.json
+train: 699,960 rows, 26 columns; ['id', 'amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', 'merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt', 'is_fraud']
+test: 299,984 rows, 25 columns; ['id', 'amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', 'merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt']
+sample_submission: 299,984 rows, 2 columns; ['id', 'is_fraud']
+Target counts: {0: 688271, 1: 11689}; positive rate: 1.6699525687%
+Features (24, expected 24): ['amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', 'merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt']
+Categorical features: ['day_of_week', 'merchant_category', 'card_type', 'auth_method', 'channel', 'device_type']; unknown test values mapped to missing: {'day_of_week': 0, 'merchant_category': 0, 'card_type': 0, 'auth_method': 0, 'channel': 0, 'device_type': 0}
+tuned_blend: 0.947036821, passes CV gate=True
+lightgbm_risk_count {'fold': 1, 'best_round': 1552, 'seconds': 32.92675450000388, 'auc': 0.9459292187480353}
+lightgbm_risk_count {'fold': 2, 'best_round': 1524, 'seconds': 32.512575200002175, 'auc': 0.949058373542233}
+lightgbm_risk_count {'fold': 3, 'best_round': 1366, 'seconds': 30.3474930000084, 'auc': 0.9517424783177441}
+lightgbm_risk_count {'fold': 4, 'best_round': 928, 'seconds': 21.774265100000775, 'auc': 0.947521067406915}
+lightgbm_risk_count {'fold': 5, 'best_round': 1792, 'seconds': 36.86921160000202, 'auc': 0.9423435642429652}
+risk_count_blend: 0.947089613, passes CV gate=False
+xgboost_risk_count {'fold': 1, 'best_round': 374, 'seconds': 18.61041039999691, 'auc': 0.9448628547984349}
+xgboost_risk_count {'fold': 2, 'best_round': 455, 'seconds': 21.905446699995082, 'auc': 0.9483340863691876}
+xgboost_risk_count {'fold': 3, 'best_round': 452, 'seconds': 21.862418799995794, 'auc': 0.9511949074459423}
+xgboost_risk_count {'fold': 4, 'best_round': 378, 'seconds': 18.3917153999937, 'auc': 0.9463561834153479}
+xgboost_risk_count {'fold': 5, 'best_round': 457, 'seconds': 21.278623299993342, 'auc': 0.9422877577051488}
+three_model_blend: 0.947181246, passes CV gate=False

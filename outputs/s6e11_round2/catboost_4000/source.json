@@ -1,0 +1,12 @@
+{
+  "original_dir": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\catboost_4000",
+  "files": {
+    "oof_csv": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\catboost_4000\\catboost_oof.csv",
+    "metrics": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\catboost_4000\\metrics.json",
+    "folds": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\lightgbm_baseline\\folds.csv",
+    "labels": "D:\\personalproject\\kaggle-s6e11-fraud\\data\\raw\\train.csv",
+    "params": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\catboost_4000\\params.json",
+    "test_prediction": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\catboost_4000\\catboost_test.csv",
+    "official_test": "D:\\personalproject\\kaggle-s6e11-fraud\\data\\raw\\test.csv"
+  }
+}

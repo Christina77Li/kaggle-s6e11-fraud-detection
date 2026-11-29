@@ -1,0 +1,4 @@
+{
+  "experiment": "lightgbm_risk_count",
+  "oof_auc": 0.9472527896358119
+}

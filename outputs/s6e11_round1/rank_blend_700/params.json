@@ -1,0 +1,8 @@
+{
+  "method": "global OOF percentile rank, average ties, 50/50",
+  "weights": {
+    "lightgbm_baseline": 0.5,
+    "catboost_700": 0.5
+  },
+  "random_seed": null
+}

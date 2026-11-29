@@ -1,0 +1,70 @@
+{
+  "model_params": {
+    "iterations": 4000,
+    "depth": 6,
+    "learning_rate": 0.06,
+    "loss_function": "Logloss",
+    "eval_metric": "AUC",
+    "early_stopping_rounds": 80,
+    "use_best_model": true,
+    "task_type": "CPU",
+    "thread_count": 4,
+    "random_seed": 42,
+    "allow_writing_files": false,
+    "verbose": 100
+  },
+  "features": [
+    "amount_usd",
+    "hours_since_last_txn",
+    "txn_count_last_24h",
+    "distance_from_home_km",
+    "card_age_months",
+    "customer_age",
+    "account_balance_usd",
+    "cvv_retry_count",
+    "velocity_score",
+    "time_of_day_hour",
+    "day_of_week",
+    "merchant_risk_score",
+    "prior_disputes",
+    "merchant_category",
+    "card_type",
+    "auth_method",
+    "channel",
+    "device_type",
+    "is_foreign_transaction",
+    "is_new_merchant",
+    "used_vpn",
+    "ip_country_mismatch",
+    "billing_shipping_mismatch",
+    "is_ai_generated_scam_attempt",
+    "risk_flag_count"
+  ],
+  "categorical_features": [
+    "day_of_week",
+    "merchant_category",
+    "card_type",
+    "auth_method",
+    "channel",
+    "device_type"
+  ],
+  "fold_source": "outputs/lightgbm_baseline/folds.csv",
+  "blend_weights": {
+    "lightgbm": 0.5,
+    "catboost": 0.5
+  },
+  "python": "3.14.3",
+  "dependencies": {
+    "catboost": "1.2.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "bootstrap": {
+    "random_state": 42,
+    "replicates": 1000,
+    "stratified": true,
+    "paired": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "round3_reassessment_selected": "nested_weighted_blend",
+  "selection_reason": "pairwise CI includes zero; higher historical CI lower bound versus tuned_blend",
+  "round3_comparisons_to_tuned_blend": {
+    "lightgbm_risk_count": {
+      "ci_low": 8.547830060462515e-07,
+      "ci_high": 0.0004437904433332667,
+      "folds_improved": 4,
+      "edge_pass": true
+    },
+    "nested_weighted_blend": {
+      "ci_low": 5.639552352299515e-05,
+      "ci_high": 0.0002952552059571511,
+      "folds_improved": 5,
+      "edge_pass": false
+    }
+  },
+  "final_champion": "nested_weighted_blend",
+  "final_auc": 0.94721366083715,
+  "submission": "outputs/s6e11_round4/nested_weighted_blend/submission.csv",
+  "submission_sha256": "212617612f2ca1d4c6680236ba1a1259e7cb1cce7174c54be6caec5a06583a83",
+  "fit_seconds": null
+}
