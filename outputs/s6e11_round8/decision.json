@@ -1,0 +1,6 @@
+{
+  "winner": "nested_weighted_blend_zone",
+  "reason": "Pairwise bootstrap did not identify a dominant candidate; used rule 5.4 ordering.",
+  "test_zone_rows": 16730,
+  "champion_at_start": "nested_weighted_blend"
+}

@@ -1,0 +1,24 @@
+{
+  "parent": "outputs/s6e11_round4/nested_weighted_blend",
+  "formula": "percentile_rank(percentile_rank(prediction) - 2 * zone)",
+  "rank_ties": "average",
+  "flags": [
+    "cvv_retry_count",
+    "prior_disputes",
+    "is_new_merchant",
+    "is_foreign_transaction",
+    "used_vpn",
+    "ip_country_mismatch",
+    "billing_shipping_mismatch",
+    "is_ai_generated_scam_attempt"
+  ],
+  "zone": "(m < 13.1) | ((m <= 20) & (v <= 4.1)) | (clean & (((m <= 33.8) & (v <= 4.1)) | ((m <= 25) & (v <= 6))))",
+  "threshold_provenance": "external full-training-set rule",
+  "training_seed_policy": "deterministic postprocessing; no training",
+  "bootstrap": {
+    "random_state": 42,
+    "replicates": 1000,
+    "stratified": true,
+    "paired": true
+  }
+}

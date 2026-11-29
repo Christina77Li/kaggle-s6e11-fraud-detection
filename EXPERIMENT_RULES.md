@@ -36,9 +36,9 @@
 
 | 项目 | 内容 |
 |---|---|
-| 版本 | nested_weighted_blend |
-| OOF AUC | 0.947214 |
-| 提交文件 | `outputs/s6e11_round4/nested_weighted_blend/submission.csv` |
+| 版本 | nested_weighted_blend_zone |
+| OOF AUC | 0.947303 |
+| 提交文件 | `outputs/s6e11_round8/nested_weighted_blend_zone/submission.csv` |
 
 历史提交（多个文件同名 `submission.csv`，一律以完整路径区分）：
 
