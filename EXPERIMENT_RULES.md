@@ -46,7 +46,7 @@
 |---|---|---:|---:|---|
 | 2026-11-26 | LightGBM 基线 + CatBoost（700 轮）50/50 概率融合 | 0.946391 | 0.94681 | `outputs/rank_blend_diagnostics/probability_blend_submission.csv` |
 | 2026-11-30 | 调参 LightGBM + 补训 CatBoost（4,000 轮上限）50/50 概率融合 | 0.947037 | 0.94740 | `outputs/s6e11_followup/tuned_blend/submission.csv` |
-| 日期未提供 | 调参 LightGBM + 补训 CatBoost 嵌套加权融合 | 0.947214 | 0.94744 | `outputs/s6e11_round4/nested_weighted_blend/submission.csv` |
+| 2026-11-30 | 调参 LightGBM + 补训 CatBoost 嵌套加权融合 | 0.947214 | 0.94744 | `outputs/s6e11_round4/nested_weighted_blend/submission.csv` |
 
 ---
 

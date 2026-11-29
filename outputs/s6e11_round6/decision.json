@@ -1,0 +1,13 @@
+{
+  "winner": null,
+  "reason": "No candidate passed the paired bootstrap against the local champion.",
+  "seed_auc_range": 0.00021970132025783684,
+  "weights_lgb": [
+    0.9,
+    0.8,
+    0.9,
+    0.8,
+    0.9
+  ],
+  "test_weight_lgb": 0.8600000000000001
+}
