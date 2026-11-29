@@ -1,0 +1,752 @@
+{
+  "champion_auc": 0.9473025163068672,
+  "logit_only_oof_auc": 0.947254144108091,
+  "smoothing": 10,
+  "threshold": 0.0002,
+  "conditioned_on": "archived OOF champion logit with round9 clipping/scaling",
+  "target_encoding": "all levels; outer-train-only validation mapping; inner OOF training mapping",
+  "skipped_constant": [
+    {
+      "field": "txn_count_last_24h",
+      "attribute": "n_decimals"
+    },
+    {
+      "field": "txn_count_last_24h",
+      "attribute": "frac_str"
+    },
+    {
+      "field": "txn_count_last_24h",
+      "attribute": "is_integer_valued"
+    },
+    {
+      "field": "card_age_months",
+      "attribute": "n_decimals"
+    },
+    {
+      "field": "card_age_months",
+      "attribute": "frac_str"
+    },
+    {
+      "field": "card_age_months",
+      "attribute": "str_len"
+    },
+    {
+      "field": "card_age_months",
+      "attribute": "is_integer_valued"
+    },
+    {
+      "field": "customer_age",
+      "attribute": "n_decimals"
+    },
+    {
+      "field": "customer_age",
+      "attribute": "frac_str"
+    },
+    {
+      "field": "customer_age",
+      "attribute": "str_len"
+    },
+    {
+      "field": "customer_age",
+      "attribute": "is_integer_valued"
+    },
+    {
+      "field": "cvv_retry_count",
+      "attribute": "n_decimals"
+    },
+    {
+      "field": "cvv_retry_count",
+      "attribute": "frac_str"
+    },
+    {
+      "field": "cvv_retry_count",
+      "attribute": "str_len"
+    },
+    {
+      "field": "cvv_retry_count",
+      "attribute": "is_integer_valued"
+    },
+    {
+      "field": "velocity_score",
+      "attribute": "n_decimals"
+    },
+    {
+      "field": "prior_disputes",
+      "attribute": "n_decimals"
+    },
+    {
+      "field": "prior_disputes",
+      "attribute": "frac_str"
+    },
+    {
+      "field": "prior_disputes",
+      "attribute": "str_len"
+    },
+    {
+      "field": "prior_disputes",
+      "attribute": "is_integer_valued"
+    }
+  ],
+  "digit_attributes": [
+    {
+      "field": "hours_since_last_txn",
+      "attribute": "frac_str",
+      "train_distinct": 100,
+      "single_oof_auc": 0.5604335841224379,
+      "conditional_auc": 0.9479285875264671,
+      "conditional_delta": 0.0006744434183761916
+    },
+    {
+      "field": "amount_usd",
+      "attribute": "frac_str",
+      "train_distinct": 100,
+      "single_oof_auc": 0.5372393535231267,
+      "conditional_auc": 0.9474724856112674,
+      "conditional_delta": 0.00021834150317645573
+    },
+    {
+      "field": "distance_from_home_km",
+      "attribute": "frac_str",
+      "train_distinct": 100,
+      "single_oof_auc": 0.5228706638649948,
+      "conditional_auc": 0.9473726719300603,
+      "conditional_delta": 0.00011852782196930534
+    },
+    {
+      "field": "merchant_risk_score",
+      "attribute": "int_last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5334871059028833,
+      "conditional_auc": 0.9472887410118005,
+      "conditional_delta": 3.459690370954949e-05
+    },
+    {
+      "field": "hours_since_last_txn",
+      "attribute": "last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5090819333953194,
+      "conditional_auc": 0.9472857215715319,
+      "conditional_delta": 3.157746344095713e-05
+    },
+    {
+      "field": "account_balance_usd",
+      "attribute": "int_last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5137692773789547,
+      "conditional_auc": 0.9472838073866094,
+      "conditional_delta": 2.9663278518499148e-05
+    },
+    {
+      "field": "amount_usd",
+      "attribute": "int_last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.521733666174509,
+      "conditional_auc": 0.9472780587412537,
+      "conditional_delta": 2.3914633162758214e-05
+    },
+    {
+      "field": "account_balance_usd",
+      "attribute": "frac_str",
+      "train_distinct": 100,
+      "single_oof_auc": 0.5080049724990551,
+      "conditional_auc": 0.9472667558521799,
+      "conditional_delta": 1.2611744088952825e-05
+    },
+    {
+      "field": "amount_usd",
+      "attribute": "is_integer_valued",
+      "train_distinct": 2,
+      "single_oof_auc": 0.5005320915141348,
+      "conditional_auc": 0.9472659735223162,
+      "conditional_delta": 1.182941422528394e-05
+    },
+    {
+      "field": "merchant_risk_score",
+      "attribute": "str_len",
+      "train_distinct": 3,
+      "single_oof_auc": 0.5039310070731134,
+      "conditional_auc": 0.9472636266570227,
+      "conditional_delta": 9.4825489317385e-06
+    },
+    {
+      "field": "customer_age",
+      "attribute": "last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5275915133561895,
+      "conditional_auc": 0.9472624934346892,
+      "conditional_delta": 8.349326598211526e-06
+    },
+    {
+      "field": "customer_age",
+      "attribute": "int_last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5275915133561895,
+      "conditional_auc": 0.9472624934346892,
+      "conditional_delta": 8.349326598211526e-06
+    },
+    {
+      "field": "hours_since_last_txn",
+      "attribute": "is_integer_valued",
+      "train_distinct": 2,
+      "single_oof_auc": 0.5002509894186009,
+      "conditional_auc": 0.9472598518594961,
+      "conditional_delta": 5.70775140518176e-06
+    },
+    {
+      "field": "velocity_score",
+      "attribute": "int_last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5561271396946909,
+      "conditional_auc": 0.9472596340898867,
+      "conditional_delta": 5.489981795725463e-06
+    },
+    {
+      "field": "account_balance_usd",
+      "attribute": "first_digit",
+      "train_distinct": 9,
+      "single_oof_auc": 0.5111733543777299,
+      "conditional_auc": 0.9472572622407512,
+      "conditional_delta": 3.1181326602958137e-06
+    },
+    {
+      "field": "distance_from_home_km",
+      "attribute": "last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5095218081807324,
+      "conditional_auc": 0.9472571762267272,
+      "conditional_delta": 3.032118636281389e-06
+    },
+    {
+      "field": "card_age_months",
+      "attribute": "last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5086548587271933,
+      "conditional_auc": 0.9472568883532025,
+      "conditional_delta": 2.744245111596655e-06
+    },
+    {
+      "field": "card_age_months",
+      "attribute": "int_last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5086548587271933,
+      "conditional_auc": 0.9472568883532025,
+      "conditional_delta": 2.744245111596655e-06
+    },
+    {
+      "field": "distance_from_home_km",
+      "attribute": "n_decimals",
+      "train_distinct": 2,
+      "single_oof_auc": 0.501664478939954,
+      "conditional_auc": 0.9472555681870948,
+      "conditional_delta": 1.4240790038311246e-06
+    },
+    {
+      "field": "account_balance_usd",
+      "attribute": "n_decimals",
+      "train_distinct": 2,
+      "single_oof_auc": 0.5014868294035947,
+      "conditional_auc": 0.9472549197258778,
+      "conditional_delta": 7.756177868856184e-07
+    },
+    {
+      "field": "hours_since_last_txn",
+      "attribute": "first_digit",
+      "train_distinct": 9,
+      "single_oof_auc": 0.5034043752121301,
+      "conditional_auc": 0.9472541524360385,
+      "conditional_delta": 8.327947553787851e-09
+    },
+    {
+      "field": "merchant_risk_score",
+      "attribute": "n_decimals",
+      "train_distinct": 2,
+      "single_oof_auc": 0.49996519862653765,
+      "conditional_auc": 0.9472541296895554,
+      "conditional_delta": -1.4418535587701342e-08
+    },
+    {
+      "field": "merchant_risk_score",
+      "attribute": "is_integer_valued",
+      "train_distinct": 2,
+      "single_oof_auc": 0.5020594640380238,
+      "conditional_auc": 0.947254074749962,
+      "conditional_delta": -6.9358128906849e-08
+    },
+    {
+      "field": "amount_usd",
+      "attribute": "n_decimals",
+      "train_distinct": 2,
+      "single_oof_auc": 0.5015602924027298,
+      "conditional_auc": 0.9472532512775523,
+      "conditional_delta": -8.928305386124435e-07
+    },
+    {
+      "field": "card_age_months",
+      "attribute": "first_digit",
+      "train_distinct": 6,
+      "single_oof_auc": 0.4990656803730742,
+      "conditional_auc": 0.9472530016877261,
+      "conditional_delta": -1.1424203648635611e-06
+    },
+    {
+      "field": "hours_since_last_txn",
+      "attribute": "n_decimals",
+      "train_distinct": 2,
+      "single_oof_auc": 0.49498665559479565,
+      "conditional_auc": 0.947252936804315,
+      "conditional_delta": -1.2073037759519067e-06
+    },
+    {
+      "field": "distance_from_home_km",
+      "attribute": "is_integer_valued",
+      "train_distinct": 2,
+      "single_oof_auc": 0.5004903886339431,
+      "conditional_auc": 0.947252633890766,
+      "conditional_delta": -1.510217324973695e-06
+    },
+    {
+      "field": "velocity_score",
+      "attribute": "str_len",
+      "train_distinct": 2,
+      "single_oof_auc": 0.5832717854620609,
+      "conditional_auc": 0.9472523261296057,
+      "conditional_delta": -1.817978485196825e-06
+    },
+    {
+      "field": "amount_usd",
+      "attribute": "str_len",
+      "train_distinct": 5,
+      "single_oof_auc": 0.534989521867953,
+      "conditional_auc": 0.9472520147638114,
+      "conditional_delta": -2.1293442795666806e-06
+    },
+    {
+      "field": "hours_since_last_txn",
+      "attribute": "str_len",
+      "train_distinct": 3,
+      "single_oof_auc": 0.5132524877845112,
+      "conditional_auc": 0.9472516124120847,
+      "conditional_delta": -2.5316960062804483e-06
+    },
+    {
+      "field": "merchant_risk_score",
+      "attribute": "frac_str",
+      "train_distinct": 11,
+      "single_oof_auc": 0.5133589818467997,
+      "conditional_auc": 0.9472505791251197,
+      "conditional_delta": -3.564982971271391e-06
+    },
+    {
+      "field": "merchant_risk_score",
+      "attribute": "last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5133592577255943,
+      "conditional_auc": 0.947250578503631,
+      "conditional_delta": -3.5656044599097214e-06
+    },
+    {
+      "field": "merchant_risk_score",
+      "attribute": "first_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.7264395982858757,
+      "conditional_auc": 0.9472498202875254,
+      "conditional_delta": -4.323820565588221e-06
+    },
+    {
+      "field": "distance_from_home_km",
+      "attribute": "str_len",
+      "train_distinct": 3,
+      "single_oof_auc": 0.5002007950773659,
+      "conditional_auc": 0.9472497621161913,
+      "conditional_delta": -4.381991899671256e-06
+    },
+    {
+      "field": "velocity_score",
+      "attribute": "first_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.661122266665261,
+      "conditional_auc": 0.9472495356457415,
+      "conditional_delta": -4.608462349398046e-06
+    },
+    {
+      "field": "account_balance_usd",
+      "attribute": "str_len",
+      "train_distinct": 4,
+      "single_oof_auc": 0.4997235604363248,
+      "conditional_auc": 0.9472495099161131,
+      "conditional_delta": -4.6341919778258855e-06
+    },
+    {
+      "field": "account_balance_usd",
+      "attribute": "last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5000872757078164,
+      "conditional_auc": 0.94724856164879,
+      "conditional_delta": -5.582459300934595e-06
+    },
+    {
+      "field": "txn_count_last_24h",
+      "attribute": "last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.6177729594160745,
+      "conditional_auc": 0.9472474925640811,
+      "conditional_delta": -6.651544009805832e-06
+    },
+    {
+      "field": "txn_count_last_24h",
+      "attribute": "int_last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.6177729594160745,
+      "conditional_auc": 0.9472474925640811,
+      "conditional_delta": -6.651544009805832e-06
+    },
+    {
+      "field": "txn_count_last_24h",
+      "attribute": "first_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.6178309338624884,
+      "conditional_auc": 0.9472474578850165,
+      "conditional_delta": -6.68622307442579e-06
+    },
+    {
+      "field": "customer_age",
+      "attribute": "first_digit",
+      "train_distinct": 8,
+      "single_oof_auc": 0.6223592737760348,
+      "conditional_auc": 0.947247294806405,
+      "conditional_delta": -6.849301685929454e-06
+    },
+    {
+      "field": "hours_since_last_txn",
+      "attribute": "int_last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5574976745956405,
+      "conditional_auc": 0.947246921167452,
+      "conditional_delta": -7.222940638929032e-06
+    },
+    {
+      "field": "txn_count_last_24h",
+      "attribute": "str_len",
+      "train_distinct": 2,
+      "single_oof_auc": 0.500294834259291,
+      "conditional_auc": 0.9472469176871158,
+      "conditional_delta": -7.2264209751704556e-06
+    },
+    {
+      "field": "distance_from_home_km",
+      "attribute": "first_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5045730010173786,
+      "conditional_auc": 0.947246760077604,
+      "conditional_delta": -7.38403048694547e-06
+    },
+    {
+      "field": "account_balance_usd",
+      "attribute": "is_integer_valued",
+      "train_distinct": 2,
+      "single_oof_auc": 0.5003062745594968,
+      "conditional_auc": 0.9472465634386072,
+      "conditional_delta": -7.580669483697733e-06
+    },
+    {
+      "field": "amount_usd",
+      "attribute": "last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5071238130813146,
+      "conditional_auc": 0.9472455496663849,
+      "conditional_delta": -8.594441706089029e-06
+    },
+    {
+      "field": "amount_usd",
+      "attribute": "first_digit",
+      "train_distinct": 9,
+      "single_oof_auc": 0.5373158186229982,
+      "conditional_auc": 0.9472455269199016,
+      "conditional_delta": -8.61718818934154e-06
+    },
+    {
+      "field": "prior_disputes",
+      "attribute": "last_digit",
+      "train_distinct": 5,
+      "single_oof_auc": 0.5295338784367101,
+      "conditional_auc": 0.9472335285850719,
+      "conditional_delta": -2.061552301901859e-05
+    },
+    {
+      "field": "prior_disputes",
+      "attribute": "first_digit",
+      "train_distinct": 5,
+      "single_oof_auc": 0.5295338784367101,
+      "conditional_auc": 0.9472335285850719,
+      "conditional_delta": -2.061552301901859e-05
+    },
+    {
+      "field": "prior_disputes",
+      "attribute": "int_last_digit",
+      "train_distinct": 5,
+      "single_oof_auc": 0.5295338784367101,
+      "conditional_auc": 0.9472335285850719,
+      "conditional_delta": -2.061552301901859e-05
+    },
+    {
+      "field": "velocity_score",
+      "attribute": "last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5324300791295247,
+      "conditional_auc": 0.9472330203316858,
+      "conditional_delta": -2.1123776405174155e-05
+    },
+    {
+      "field": "velocity_score",
+      "attribute": "frac_str",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5324300791295247,
+      "conditional_auc": 0.9472330203316858,
+      "conditional_delta": -2.1123776405174155e-05
+    },
+    {
+      "field": "velocity_score",
+      "attribute": "is_integer_valued",
+      "train_distinct": 2,
+      "single_oof_auc": 0.5251685352846863,
+      "conditional_auc": 0.9472319260145392,
+      "conditional_delta": -2.2218093551740203e-05
+    },
+    {
+      "field": "cvv_retry_count",
+      "attribute": "last_digit",
+      "train_distinct": 4,
+      "single_oof_auc": 0.7056631411016933,
+      "conditional_auc": 0.9472303628463844,
+      "conditional_delta": -2.378126170654582e-05
+    },
+    {
+      "field": "cvv_retry_count",
+      "attribute": "first_digit",
+      "train_distinct": 4,
+      "single_oof_auc": 0.7056631411016933,
+      "conditional_auc": 0.9472303628463844,
+      "conditional_delta": -2.378126170654582e-05
+    },
+    {
+      "field": "cvv_retry_count",
+      "attribute": "int_last_digit",
+      "train_distinct": 4,
+      "single_oof_auc": 0.7056631411016933,
+      "conditional_auc": 0.9472303628463844,
+      "conditional_delta": -2.378126170654582e-05
+    },
+    {
+      "field": "distance_from_home_km",
+      "attribute": "int_last_digit",
+      "train_distinct": 10,
+      "single_oof_auc": 0.5045247359010903,
+      "conditional_auc": 0.9472249592515057,
+      "conditional_delta": -2.9184856585207086e-05
+    }
+  ],
+  "exact_values": [
+    {
+      "field": "hours_since_last_txn",
+      "attribute": "exact_value",
+      "train_distinct": 3633,
+      "train_singleton_values": 349,
+      "train_singleton_value_share": 0.09606385906963942,
+      "train_singleton_row_share": 0.0004985999199954283,
+      "test_distinct": 3331,
+      "test_seen_value_share": 0.9633743620534374,
+      "test_seen_row_share": 0.9994699717318257,
+      "single_oof_auc": 0.584375668996366,
+      "conditional_auc": 0.9476173480187534,
+      "conditional_delta": 0.0003632039106624685
+    },
+    {
+      "field": "account_balance_usd",
+      "attribute": "exact_value",
+      "train_distinct": 43317,
+      "train_singleton_values": 15279,
+      "train_singleton_value_share": 0.3527252579818547,
+      "train_singleton_row_share": 0.021828390193725355,
+      "test_distinct": 31803,
+      "test_seen_value_share": 0.8174386064207779,
+      "test_seen_row_share": 0.9777721478478852,
+      "single_oof_auc": 0.5348090466714739,
+      "conditional_auc": 0.947401618507912,
+      "conditional_delta": 0.00014747439982110144
+    },
+    {
+      "field": "customer_age",
+      "attribute": "exact_value",
+      "train_distinct": 64,
+      "train_singleton_values": 0,
+      "train_singleton_value_share": 0.0,
+      "train_singleton_row_share": 0.0,
+      "test_distinct": 64,
+      "test_seen_value_share": 1.0,
+      "test_seen_row_share": 1.0,
+      "single_oof_auc": 0.645187925508105,
+      "conditional_auc": 0.9473964401405062,
+      "conditional_delta": 0.00014229603241522337
+    },
+    {
+      "field": "amount_usd",
+      "attribute": "exact_value",
+      "train_distinct": 13387,
+      "train_singleton_values": 3780,
+      "train_singleton_value_share": 0.282363486964966,
+      "train_singleton_row_share": 0.0054003085890622325,
+      "test_distinct": 10510,
+      "test_seen_value_share": 0.8655566127497621,
+      "test_seen_row_share": 0.9946063790068803,
+      "single_oof_auc": 0.5436064192006915,
+      "conditional_auc": 0.9473762666201871,
+      "conditional_delta": 0.00012212251209620106
+    },
+    {
+      "field": "distance_from_home_km",
+      "attribute": "exact_value",
+      "train_distinct": 4365,
+      "train_singleton_values": 272,
+      "train_singleton_value_share": 0.06231386025200458,
+      "train_singleton_row_share": 0.0003885936339219384,
+      "test_distinct": 4108,
+      "test_seen_value_share": 0.9756572541382668,
+      "test_seen_row_share": 0.9995699770654435,
+      "single_oof_auc": 0.5109259132240568,
+      "conditional_auc": 0.947277421342534,
+      "conditional_delta": 2.3277234443064287e-05
+    },
+    {
+      "field": "merchant_risk_score",
+      "attribute": "exact_value",
+      "train_distinct": 950,
+      "train_singleton_values": 26,
+      "train_singleton_value_share": 0.02736842105263158,
+      "train_singleton_row_share": 3.7144979713126464e-05,
+      "test_distinct": 917,
+      "test_seen_value_share": 0.990185387131952,
+      "test_seen_row_share": 0.9999566643554323,
+      "single_oof_auc": 0.7493721334551744,
+      "conditional_auc": 0.9472664917195202,
+      "conditional_delta": 1.2347611429208705e-05
+    },
+    {
+      "field": "card_age_months",
+      "attribute": "exact_value",
+      "train_distinct": 49,
+      "train_singleton_values": 0,
+      "train_singleton_value_share": 0.0,
+      "train_singleton_row_share": 0.0,
+      "test_distinct": 49,
+      "test_seen_value_share": 0.9795918367346939,
+      "test_seen_row_share": 0.9999966664888794,
+      "single_oof_auc": 0.510428483559191,
+      "conditional_auc": 0.9472574568909842,
+      "conditional_delta": 3.3127828932277836e-06
+    },
+    {
+      "field": "velocity_score",
+      "attribute": "exact_value",
+      "train_distinct": 666,
+      "train_singleton_values": 31,
+      "train_singleton_value_share": 0.046546546546546545,
+      "train_singleton_row_share": 4.428824504257386e-05,
+      "test_distinct": 644,
+      "test_seen_value_share": 0.9875776397515528,
+      "test_seen_row_share": 0.9999599978665529,
+      "single_oof_auc": 0.7062855740648146,
+      "conditional_auc": 0.9472552901330902,
+      "conditional_delta": 1.1460249992323313e-06
+    },
+    {
+      "field": "txn_count_last_24h",
+      "attribute": "exact_value",
+      "train_distinct": 12,
+      "train_singleton_values": 0,
+      "train_singleton_value_share": 0.0,
+      "train_singleton_row_share": 0.0,
+      "test_distinct": 11,
+      "test_seen_value_share": 1.0,
+      "test_seen_row_share": 1.0,
+      "single_oof_auc": 0.6185155312860916,
+      "conditional_auc": 0.9472491306837625,
+      "conditional_delta": -5.013424328459415e-06
+    },
+    {
+      "field": "prior_disputes",
+      "attribute": "exact_value",
+      "train_distinct": 5,
+      "train_singleton_values": 0,
+      "train_singleton_value_share": 0.0,
+      "train_singleton_row_share": 0.0,
+      "test_distinct": 5,
+      "test_seen_value_share": 1.0,
+      "test_seen_row_share": 1.0,
+      "single_oof_auc": 0.5295338784367101,
+      "conditional_auc": 0.9472335285850719,
+      "conditional_delta": -2.061552301901859e-05
+    },
+    {
+      "field": "cvv_retry_count",
+      "attribute": "exact_value",
+      "train_distinct": 4,
+      "train_singleton_values": 0,
+      "train_singleton_value_share": 0.0,
+      "train_singleton_row_share": 0.0,
+      "test_distinct": 4,
+      "test_seen_value_share": 1.0,
+      "test_seen_row_share": 1.0,
+      "single_oof_auc": 0.7056631411016933,
+      "conditional_auc": 0.9472303628463844,
+      "conditional_delta": -2.378126170654582e-05
+    }
+  ],
+  "C_executed": true,
+  "C_features": [
+    [
+      "hours_since_last_txn",
+      "frac_str"
+    ],
+    [
+      "amount_usd",
+      "frac_str"
+    ],
+    [
+      "hours_since_last_txn",
+      "exact_value"
+    ]
+  ],
+  "C_results": [
+    {
+      "name": "C_digit_te",
+      "oof_auc": 0.9481645063434377,
+      "delta_auc": 0.0010089258543610757,
+      "bootstrap_mean": 0.0010179264974192522,
+      "ci_low": 0.0006855295788338461,
+      "ci_high": 0.0013544163514382977,
+      "passed": true,
+      "edge_pass": false,
+      "folds_improved": 5,
+      "fold_deltas": [
+        0.0014502996093546106,
+        0.0005189677102045431,
+        0.0012568270531329029,
+        0.0015410036816000394,
+        0.0005174607270560516
+      ],
+      "bootstrap_seconds": 21.313595499959774
+    },
+    {
+      "name": "C_without_amount_usd",
+      "oof_auc": 0.947978309847102,
+      "delta_auc": 0.0008227293580252981,
+      "delta_vs_full": -0.00018619649633577762
+    },
+    {
+      "name": "C_without_hours_since_last_txn",
+      "oof_auc": 0.9472378776380753,
+      "delta_auc": 8.22971489986557e-05,
+      "delta_vs_full": -0.00092662870536242
+    }
+  ]
+}

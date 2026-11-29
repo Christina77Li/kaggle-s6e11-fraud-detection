@@ -35,3 +35,8 @@
 8,nested_weighted_blend_zone,Externally selected zero-fraud zone rank postprocessing,0.9473025163068672,0.9456707261508934,0.9490365083042601,0.9518415694509248,0.9476369559646349,0.9426011837890175,8.885546971726388e-05,7.870262356635959e-05,0.00010100609100862911,5,True,outputs/s6e11_round8/nested_weighted_blend_zone/submission.csv,,,outputs/s6e11_round8/nested_weighted_blend_zone
 8,seed_average_nested_blend_zone,Externally selected zero-fraud zone rank postprocessing,0.9473437152840929,0.9458386902308142,0.9490125612545148,0.951767879528548,0.947701939563749,0.9426491773183238,0.00013005444694291768,4.1456484816956855e-05,0.00022598995842277033,5,True,,,,outputs/s6e11_round8/seed_average_nested_blend_zone
 9,digit_shape_diagnostics,44 single-attribute and 10 conditional digit-shape diagnostics; no candidate or gate,,,,,,,,,,,,,,,outputs/s6e11_round9
+10,digit_attribute_diagnostics,57 conditional diagnostics only,,,,,,,,,,,,,,,D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round10
+10,exact_value_diagnostics,11 conditional diagnostics only,,,,,,,,,,,,,,,D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round10
+10,C_digit_te,Seed 42 feature diagnostic,0.9481645063434377,,,,,,,,,,,,,,D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round10/C_digit_te
+10,C_without_amount_usd,Seed 42 feature diagnostic,0.947978309847102,,,,,,,,,,,,,,D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round10/C_without_amount_usd
+10,C_without_hours_since_last_txn,Seed 42 feature diagnostic,0.9472378776380753,,,,,,,,,,,,,,D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round10/C_without_hours_since_last_txn
