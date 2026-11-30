@@ -1,0 +1,51 @@
+{
+  "seeds": [
+    42,
+    7,
+    123,
+    2024,
+    31415
+  ],
+  "feature_group": "A1_F1",
+  "model_params": {
+    "objective": "binary",
+    "metric": "auc",
+    "n_estimators": 4000,
+    "learning_rate": 0.02,
+    "num_leaves": 16,
+    "min_child_samples": 212,
+    "random_state": 42,
+    "deterministic": true,
+    "force_col_wise": true,
+    "n_jobs": 4,
+    "verbosity": -1,
+    "subsample_freq": 1,
+    "feature_fraction": 0.6005102484740245,
+    "bagging_fraction": 0.8976600433592264,
+    "lambda_l1": 3.2226217105625583e-06,
+    "lambda_l2": 3.1279038342273897
+  },
+  "early_stopping_rounds": 100,
+  "target_encoded": [
+    [
+      "hours_since_last_txn",
+      "frac_str"
+    ],
+    [
+      "amount_usd",
+      "frac_str"
+    ],
+    [
+      "hours_since_last_txn",
+      "exact_value"
+    ]
+  ],
+  "native_fields": [],
+  "seed42_source": "D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round10/C_digit_te",
+  "bootstrap": {
+    "random_state": 42,
+    "replicates": 1000,
+    "stratified": true,
+    "paired": true
+  }
+}

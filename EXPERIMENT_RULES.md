@@ -36,9 +36,9 @@
 
 | 项目 | 内容 |
 |---|---|
-| 版本 | nested_weighted_blend_zone |
-| OOF AUC | 0.947303 |
-| 提交文件 | `outputs/s6e11_round8/nested_weighted_blend_zone/submission.csv` |
+| 版本 | B3_new_cat_zone |
+| OOF AUC | 0.948439 |
+| 提交文件 | `outputs/s6e11_round11/B3_new_cat_zone/submission.csv` |
 
 历史提交（多个文件同名 `submission.csv`，一律以完整路径区分）：
 
@@ -101,6 +101,7 @@
 
 - round6 测得调参 LightGBM 五个种子之间的 OOF AUC 最大差为 0.000220，原种子 42 是其中最高的一个。配对 bootstrap 只衡量评估样本的不确定性，不包含这部分训练波动。
 - 今后比较 LightGBM 候选时，双方都使用同一组 5 个种子（42、7、123、2024、31415）平均后的模型。
+- 如果本地冠军含单种子 LightGBM，以本地冠军为正式基准，同时附上同五种子对照。两项配对 bootstrap 的 CI 下限均大于零才可更换冠军；结论不一致时保留冠军并由用户决定。本地冠军的 LightGBM 已为五种子平均时，此过渡条款自动不再适用。
 - CatBoost 等训练成本高的模型可以只用单种子，但必须在报告中注明。
 
 ---

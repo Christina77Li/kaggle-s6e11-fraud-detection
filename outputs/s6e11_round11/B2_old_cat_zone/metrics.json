@@ -1,0 +1,62 @@
+{
+  "oof_auc": 0.9483851052175477,
+  "fold_auc": [
+    0.9473171620735095,
+    0.9497579834778221,
+    0.9528941086255577,
+    0.9490686148132802,
+    0.9432332498077306
+  ],
+  "fold_best_iteration": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "fold_fit_seconds": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "total_fit_seconds": null,
+  "local_comparison": {
+    "delta_auc": 0.001082588910680471,
+    "bootstrap_mean": 0.0010904935345831908,
+    "ci_low": 0.0008137941665436077,
+    "ci_high": 0.0013817731987119885,
+    "passed": true,
+    "edge_pass": false,
+    "folds_improved": 5,
+    "fold_deltas": [
+      0.0016464359226160408,
+      0.0007214751735620251,
+      0.0010525391746328827,
+      0.0014316588486452675,
+      0.0006320660187131288
+    ],
+    "bootstrap_seconds": 24.73839610000141
+  },
+  "matched_seed_comparison": {
+    "delta_auc": 0.0010413899334548171,
+    "bootstrap_mean": 0.0010481027789883272,
+    "ci_low": 0.0007853761554331262,
+    "ci_high": 0.001332639471296107,
+    "passed": true,
+    "edge_pass": false,
+    "folds_improved": 5,
+    "fold_deltas": [
+      0.0014784718426952281,
+      0.0007454222233073127,
+      0.0011262290970096567,
+      0.0013666752495311574,
+      0.0005840724894068394
+    ],
+    "bootstrap_seconds": 25.466432699991856
+  },
+  "matched_seed_baseline": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round8\\seed_average_nested_blend_zone",
+  "matched_seed_baseline_auc": 0.9473437152840929,
+  "selected": false
+}

@@ -1,0 +1,11 @@
+{
+  "lightgbm": "B_lightgbm_five_seed",
+  "zone_source": "round8",
+  "feature_group": "A1_F1",
+  "bootstrap": {
+    "random_state": 42,
+    "replicates": 1000,
+    "stratified": true,
+    "paired": true
+  }
+}

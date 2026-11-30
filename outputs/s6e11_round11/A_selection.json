@@ -1,0 +1,90 @@
+{
+  "winner": "A1_F1",
+  "reason": "Neither alternative passed against A1.",
+  "target_encoded": [
+    [
+      "hours_since_last_txn",
+      "frac_str"
+    ],
+    [
+      "amount_usd",
+      "frac_str"
+    ],
+    [
+      "hours_since_last_txn",
+      "exact_value"
+    ]
+  ],
+  "native_fields": [],
+  "cat_frac_fields": [
+    "hours_since_last_txn",
+    "amount_usd"
+  ],
+  "seed42_path": "D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round10/C_digit_te",
+  "comparisons": [
+    {
+      "experiment": "A1_F1",
+      "oof_auc": 0.9481645063434377,
+      "delta_auc": 0.0,
+      "reused": true,
+      "source": "D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round10/C_digit_te",
+      "fold1_auc": 0.9468987190803871,
+      "fold2_auc": 0.9495340986040264,
+      "fold3_auc": 0.9529017056849358,
+      "fold4_auc": 0.9490710912371346,
+      "fold5_auc": 0.942925784852049
+    },
+    {
+      "experiment": "A2_F1_native",
+      "oof_auc": 0.9440592701586853,
+      "reused": false,
+      "source": "D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round11/A2_F1_native",
+      "delta_auc": -0.004105236184752448,
+      "bootstrap_mean": -0.004116636425542541,
+      "ci_low": -0.0047031167586356944,
+      "ci_high": -0.0035683084793037612,
+      "passed": false,
+      "edge_pass": false,
+      "folds_improved": 0,
+      "fold_deltas": [
+        -0.00334745069031539,
+        -0.003999060984817615,
+        -0.0035838886809633763,
+        -0.003579986060685547,
+        -0.00474438999267246
+      ],
+      "bootstrap_seconds": 17.380818700010423,
+      "fold1_auc": 0.9435512683900718,
+      "fold2_auc": 0.9455350376192088,
+      "fold3_auc": 0.9493178170039724,
+      "fold4_auc": 0.9454911051764491,
+      "fold5_auc": 0.9381813948593766
+    },
+    {
+      "experiment": "A3_native",
+      "oof_auc": 0.9440437694869362,
+      "reused": false,
+      "source": "D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round11/A3_native",
+      "delta_auc": -0.004120736856501495,
+      "bootstrap_mean": -0.004135960250982554,
+      "ci_low": -0.004715362315420008,
+      "ci_high": -0.0035658242090931716,
+      "passed": false,
+      "edge_pass": false,
+      "folds_improved": 0,
+      "fold_deltas": [
+        -0.003620671307049572,
+        -0.0038254223470970405,
+        -0.0035719819604982384,
+        -0.0039107175933090765,
+        -0.004664293061527713
+      ],
+      "bootstrap_seconds": 17.264185499981977,
+      "fold1_auc": 0.9432780477733376,
+      "fold2_auc": 0.9457086762569293,
+      "fold3_auc": 0.9493297237244376,
+      "fold4_auc": 0.9451603736438255,
+      "fold5_auc": 0.9382614917905213
+    }
+  ]
+}

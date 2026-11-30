@@ -1,0 +1,29 @@
+{
+  "grid": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "weights_lgb_by_fold": [
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.9
+  ],
+  "test_weight_lgb": 0.8200000000000001,
+  "test_weight_cat": 0.17999999999999994,
+  "lightgbm": "B_lightgbm_five_seed",
+  "catboost": "D:\\personalproject\\kaggle-s6e11-fraud\\outputs\\s6e11_round11\\B_catboost_new",
+  "zone_source": "round8",
+  "feature_group": "A1_F1",
+  "bootstrap": {
+    "random_state": 42,
+    "replicates": 1000,
+    "stratified": true,
+    "paired": true
+  }
+}

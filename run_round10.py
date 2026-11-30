@@ -69,11 +69,16 @@ def conditional(codes, size, y, fold, logit):
     return roc_auc_score(y, simple), roc_auc_score(y, added)
 
 
-def fit_trees(name, chosen, train, test, raw, raw_test, y, fold, settings):
+def fit_trees(name, chosen, train, test, raw, raw_test, y, fold, settings, *,
+              output=OUT, native_fields=(), seed=42):
     x, xt = train[settings["features"]], test[settings["features"]]
     cats = shared.read_json(BASE/"params.json")["categorical_features"]
-    params = settings["model_params"]
-    require(params["random_state"] == 42, "Unexpected tuned seed")
+    params = settings["model_params"] | {"random_state": seed}
+    native_names = [f"{field}_frac_str_cat" for field in native_fields]
+    native = {
+        name: (attributes(raw[field])["frac_str"], attributes(raw_test[field])["frac_str"])
+        for field, name in zip(native_fields, native_names)
+    }
     codes = {}
     for field, attr in chosen:
         a = raw[field] if attr == "exact_value" else attributes(raw[field])[attr]
@@ -98,9 +103,16 @@ def fit_trees(name, chosen, train, test, raw, raw_test, y, fold, settings):
             dtype=pd.CategoricalDtype(sorted(a[c].dropna().unique()))
             for frame in (a,b,t):
                 frame[c]=frame[c].astype(dtype)
+        for col,(tr,te) in native.items():
+            levels=sorted(tr.iloc[fit_ids].unique())
+            unseen="__UNSEEN__"
+            dtype=pd.CategoricalDtype([*levels,unseen])
+            a[col]=tr.iloc[fit_ids].astype(dtype)
+            b[col]=tr.loc[valid].where(tr.loc[valid].isin(levels),unseen).astype(dtype)
+            t[col]=te.where(te.isin(levels),unseen).astype(dtype)
         model=lgb.LGBMClassifier(**params)
         started=perf_counter()
-        model.fit(a,y[~valid],eval_X=b,eval_y=y[valid],eval_metric="auc",categorical_feature=cats,
+        model.fit(a,y[~valid],eval_X=b,eval_y=y[valid],eval_metric="auc",categorical_feature=cats+native_names,
                   callbacks=[lgb.early_stopping(settings["early_stopping_rounds"],first_metric_only=True,verbose=False)])
         elapsed=perf_counter()-started
         best=model.best_iteration_
@@ -110,9 +122,11 @@ def fit_trees(name, chosen, train, test, raw, raw_test, y, fold, settings):
         details.append(dict(best_iteration=best,fit_seconds=elapsed))
         print(name,i,details[-1],flush=True)
     pred=p,q,shared.score(y,p,fold)
-    metrics=shared.save_predictions(OUT/name,pred,train.id,test.id,y,fold,dict(
+    metrics=shared.save_predictions(output/name,pred,train.id,test.id,y,fold,dict(
         model_params=params,features=a.columns.tolist(),selected=chosen,inner_folds=5,inner_seed=42,
-        early_stopping_rounds=settings["early_stopping_rounds"],smoothing=ALPHA),details)
+        early_stopping_rounds=settings["early_stopping_rounds"],smoothing=ALPHA,
+        categorical_features=cats+native_names,native_frac_fields=list(native_fields),
+        native_unseen_category="__UNSEEN__" if native_fields else None),details)
     return pred,metrics
 
 

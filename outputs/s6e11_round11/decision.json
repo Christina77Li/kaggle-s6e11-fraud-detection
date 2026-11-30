@@ -1,0 +1,9 @@
+{
+  "winner": "B3_new_cat_zone",
+  "reason": "Won all pairwise bootstrap comparisons.",
+  "reference": "local_with_matched_gate",
+  "disagreement": [],
+  "feature_group": "A1_F1",
+  "catboost_single_model_auc": 0.9466018323963499,
+  "zone_test_rows": 16730
+}
