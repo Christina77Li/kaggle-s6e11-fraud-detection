@@ -1,0 +1,30 @@
+{
+  "timeout": 3600,
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "seed": 42,
+  "learning_rate": 0.02,
+  "num_leaves": [
+    8,
+    64
+  ],
+  "min_child_samples": [
+    50,
+    500
+  ],
+  "feature_fraction": [
+    0.5,
+    0.9
+  ],
+  "bagging_fraction": [
+    0.6,
+    0.9
+  ],
+  "bagging_freq": 1,
+  "regularization": "exact zero branch or log-uniform 1e-8..10",
+  "optuna_version": "5.1.0",
+  "search_start_epoch": 1796044655.472549
+}

@@ -1,0 +1,43 @@
+{
+  "oof_auc": 0.9493011913630033,
+  "fold_auc": [
+    0.9481098671094647,
+    0.950760658599735,
+    0.9541486922934671,
+    0.9499534283170623,
+    0.9438846052107462
+  ],
+  "fold_best_iteration": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "fold_fit_seconds": [
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "total_fit_seconds": null,
+  "champion_comparison": {
+    "delta_auc": 1.1687714820407535e-06,
+    "bootstrap_mean": 2.0230086969191817e-06,
+    "ci_low": -0.00010080093451064753,
+    "ci_high": 0.0001106514668489905,
+    "passed": false,
+    "edge_pass": false,
+    "folds_improved": 2,
+    "fold_deltas": [
+      -7.405041847474703e-05,
+      7.389188919038059e-05,
+      -4.312768268621703e-06,
+      0.00020663069353943353,
+      -0.0002490592603318076
+    ],
+    "bootstrap_seconds": 17.23178710002685
+  },
+  "zone_test_count": 16730
+}

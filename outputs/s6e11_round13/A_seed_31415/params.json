@@ -1,0 +1,26 @@
+{
+  "model_params": {
+    "objective": "binary",
+    "metric": "auc",
+    "n_estimators": 4000,
+    "learning_rate": 0.02,
+    "num_leaves": 8,
+    "min_child_samples": 54,
+    "random_state": 31415,
+    "deterministic": true,
+    "force_col_wise": true,
+    "n_jobs": 4,
+    "verbosity": -1,
+    "subsample_freq": 1,
+    "feature_fraction": 0.5130251512311761,
+    "bagging_fraction": 0.7735590816793942,
+    "lambda_l1": 1.0658627960432792e-05,
+    "lambda_l2": 2.7278546151929093
+  },
+  "bootstrap": {
+    "random_state": 42,
+    "replicates": 1000,
+    "stratified": true,
+    "paired": true
+  }
+}
