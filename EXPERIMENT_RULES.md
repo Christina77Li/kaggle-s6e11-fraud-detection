@@ -25,10 +25,10 @@
 
 | 项目 | 内容 |
 |---|---|
-| 版本 | B3_new_cat_zone |
-| OOF AUC | 0.948439 |
-| Public LB | 0.94888 |
-| 提交文件 | `outputs/s6e11_round11/B3_new_cat_zone/submission.csv` |
+| 版本 | C1_zone |
+| OOF AUC | 0.949300 |
+| Public LB | 0.94951 |
+| 提交文件 | `outputs/s6e11_round12/C1_zone/submission.csv` |
 
 ### 本地冠军
 
@@ -48,11 +48,13 @@
 | 2026-11-30 | 调参 LightGBM + 补训 CatBoost（4,000 轮上限）50/50 概率融合 | 0.947037 | 0.94740 | `outputs/s6e11_followup/tuned_blend/submission.csv` |
 | 2026-11-30 | 调参 LightGBM + 补训 CatBoost 嵌套加权融合 | 0.947214 | 0.94744 | `outputs/s6e11_round4/nested_weighted_blend/submission.csv` |
 | 日期未提供 | B3_new_cat_zone · 五种子 F1 LightGBM 与新 CatBoost 嵌套融合 + zone | 0.948439 | 0.94888 | `outputs/s6e11_round11/B3_new_cat_zone/submission.csv` |
+| 2026-11-30 | nested_weighted_blend_zone | 0.947303 | 0.94752 | `outputs/s6e11_round8/nested_weighted_blend_zone/submission.csv` |
+| 2026-11-30 | C1_zone | 0.949300 | 0.94951 | `outputs/s6e11_round12/C1_zone/submission.csv` |
 
 ### 最终提交候选
 
-- `nested_weighted_blend_zone`（本地冠军）。
-- `seed_average_nested_blend_zone`（五种子稳健版）。
+- `C1_zone`（已在 Kaggle 勾选）。
+- `nested_weighted_blend_zone`（已在 Kaggle 勾选）。
 
 最终在 Kaggle 勾选哪些提交由用户决定。除非用户在 prompt 中明确要求，agent 不得修改本小节。
 

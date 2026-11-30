@@ -1,0 +1,98 @@
+diff --git a/EXPERIMENT_RULES.md b/EXPERIMENT_RULES.md
+index 4f99200..fadd666 100644
+--- a/EXPERIMENT_RULES.md
++++ b/EXPERIMENT_RULES.md
+@@ -25,10 +25,10 @@
+ 
+ | 项目 | 内容 |
+ |---|---|
+-| 版本 | B3_new_cat_zone |
+-| OOF AUC | 0.948439 |
+-| Public LB | 0.94888 |
+-| 提交文件 | `outputs/s6e11_round11/B3_new_cat_zone/submission.csv` |
++| 版本 | C1_zone |
++| OOF AUC | 0.949300 |
++| Public LB | 0.94951 |
++| 提交文件 | `outputs/s6e11_round12/C1_zone/submission.csv` |
+ 
+ ### 本地冠军
+ 
+@@ -36,9 +36,9 @@
+ 
+ | 项目 | 内容 |
+ |---|---|
+-| 版本 | C1_zone |
+-| OOF AUC | 0.949300 |
+-| 提交文件 | `outputs/s6e11_round12/C1_zone/submission.csv` |
++| 版本 | nested_weighted_blend |
++| OOF AUC | 0.947214 |
++| 提交文件 | `outputs/s6e11_round4/nested_weighted_blend/submission.csv` |
+ 
+ 历史提交（多个文件同名 `submission.csv`，一律以完整路径区分）：
+ 
+@@ -46,13 +46,13 @@
+ |---|---|---:|---:|---|
+ | 2026-11-26 | LightGBM 基线 + CatBoost（700 轮）50/50 概率融合 | 0.946391 | 0.94681 | `outputs/rank_blend_diagnostics/probability_blend_submission.csv` |
+ | 2026-11-30 | 调参 LightGBM + 补训 CatBoost（4,000 轮上限）50/50 概率融合 | 0.947037 | 0.94740 | `outputs/s6e11_followup/tuned_blend/submission.csv` |
+-| 2026-11-30 | 调参 LightGBM + 补训 CatBoost 嵌套加权融合 | 0.947214 | 0.94744 | `outputs/s6e11_round4/nested_weighted_blend/submission.csv` |
+-| 日期未提供 | B3_new_cat_zone · 五种子 F1 LightGBM 与新 CatBoost 嵌套融合 + zone | 0.948439 | 0.94888 | `outputs/s6e11_round11/B3_new_cat_zone/submission.csv` |
++| 2026-11-30 | nested_weighted_blend_zone | 0.947303 | 0.94752 | `outputs/s6e11_round8/nested_weighted_blend_zone/submission.csv` |
++| 2026-11-30 | C1_zone | 0.949300 | 0.94951 | `outputs/s6e11_round12/C1_zone/submission.csv` |
+ 
+ ### 最终提交候选
+ 
+-- `nested_weighted_blend_zone`（本地冠军）。
+-- `seed_average_nested_blend_zone`（五种子稳健版）。
++- `C1_zone`（已在 Kaggle 勾选）。
++- `nested_weighted_blend_zone`（已在 Kaggle 勾选）。
+ 
+ 最终在 Kaggle 勾选哪些提交由用户决定。除非用户在 prompt 中明确要求，agent 不得修改本小节。
+ 
+@@ -66,7 +66,6 @@
+ - 不修改分折文件 `outputs/lightgbm_baseline/folds.csv`。
+ - 不在 prompt 没有要求时自行调参、加特征或换模型。
+ - 不报告没有实际运行或没有核对过的数字，不推测结果。
+-- 新建的目录和文件必须继承上级目录的权限，不要设置独立的访问控制。每轮结束前，对本轮新建的目录执行 `icacls <目录> /reset /T`，并确认结果中包含 Authenticated Users。
+ 
+ ---
+ 
+@@ -98,13 +97,6 @@
+ - 测试集预测使用 5 次所选权重的平均值。
+ - 等权融合不需要选权重，可以直接在全部 OOF 上评估。
+ 
+-### 随机种子
+-
+-- round6 测得调参 LightGBM 五个种子之间的 OOF AUC 最大差为 0.000220，原种子 42 是其中最高的一个。配对 bootstrap 只衡量评估样本的不确定性，不包含这部分训练波动。
+-- 今后比较 LightGBM 候选时，双方都使用同一组 5 个种子（42、7、123、2024、31415）平均后的模型。
+-- 如果本地冠军含单种子 LightGBM，以本地冠军为正式基准，同时附上同五种子对照。两项配对 bootstrap 的 CI 下限均大于零才可更换冠军；结论不一致时保留冠军并由用户决定。本地冠军的 LightGBM 已为五种子平均时，此过渡条款自动不再适用。
+-- CatBoost 等训练成本高的模型可以只用单种子，但必须在报告中注明。
+-
+ ---
+ 
+ ## 5. 判断规则（对所有候选统一适用）
+@@ -125,7 +117,6 @@
+    CI 下限 < 0.00002 的达标候选，标注为“边缘达标”。
+ 6. 没有候选达标时，不生成提交文件，在报告里写明“本轮无新冠军”。
+ 7. 达标但只有 ≤ 2/5 折提升的，需要在风险里特别指出。
+-8. 候选相对本地冠军的 OOF 提升小于 0.000220 时，即使达标，也在报告中标注“低于种子波动”。不涉及模型训练的确定性后处理不适用此标注。
+ 
+ ---
+ 
+@@ -145,6 +136,8 @@
+   - `submission_path` 写提交文件相对仓库根目录的完整路径，没有生成提交文件就留空。
+   - `submitted` 和 `public_lb`：agent 不得自行推断。我在 prompt 中明确给出时照填，否则留空。
+ - 提交文件统一命名为 `submission.csv`，放在对应实验子目录里；查找和引用时一律使用完整路径。
++- 每轮结束、汇报之前执行 git commit，message 格式为
++  "round<N>: <一句话结论>"。不要 push，不要修改 .gitignore。
+ 
+ ### 历史结果
+ 
+@@ -164,8 +157,6 @@
+ - 预测值均为 `[0,1]` 内的有限数值
+ - 测试预测与 OOF 使用同一个融合公式和权重
+ 
+-- 每轮结束、汇报之前执行 git commit，message 格式为 `round<N>: <一句话结论>`。不要 push，不要修改 .gitignore。
+-
+ ---
+ 
+ ## 7. 汇报格式
