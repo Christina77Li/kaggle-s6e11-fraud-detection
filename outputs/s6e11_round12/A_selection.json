@@ -1,0 +1,202 @@
+{
+  "winner": "A2",
+  "features": [
+    [
+      "hours_since_last_txn",
+      "frac_str"
+    ],
+    [
+      "amount_usd",
+      "frac_str"
+    ],
+    [
+      "hours_since_last_txn",
+      "exact_value"
+    ],
+    [
+      "distance_from_home_km",
+      "frac_str"
+    ],
+    [
+      "amount_usd",
+      "exact_value"
+    ],
+    [
+      "account_balance_usd",
+      "exact_value"
+    ],
+    [
+      "account_balance_usd",
+      "frac_str"
+    ],
+    [
+      "customer_age",
+      "exact_value"
+    ],
+    [
+      "merchant_risk_score",
+      "int_last_digit"
+    ],
+    [
+      "hours_since_last_txn",
+      "last_digit"
+    ],
+    [
+      "account_balance_usd",
+      "int_last_digit"
+    ],
+    [
+      "amount_usd",
+      "int_last_digit"
+    ],
+    [
+      "distance_from_home_km",
+      "exact_value"
+    ],
+    [
+      "merchant_risk_score",
+      "exact_value"
+    ],
+    [
+      "amount_usd",
+      "is_integer_valued"
+    ],
+    [
+      "merchant_risk_score",
+      "str_len"
+    ],
+    [
+      "customer_age",
+      "int_last_digit"
+    ],
+    [
+      "hours_since_last_txn",
+      "is_integer_valued"
+    ],
+    [
+      "velocity_score",
+      "int_last_digit"
+    ],
+    [
+      "card_age_months",
+      "exact_value"
+    ],
+    [
+      "account_balance_usd",
+      "first_digit"
+    ],
+    [
+      "distance_from_home_km",
+      "last_digit"
+    ],
+    [
+      "card_age_months",
+      "int_last_digit"
+    ],
+    [
+      "distance_from_home_km",
+      "n_decimals"
+    ],
+    [
+      "velocity_score",
+      "exact_value"
+    ],
+    [
+      "account_balance_usd",
+      "n_decimals"
+    ],
+    [
+      "hours_since_last_txn",
+      "first_digit"
+    ]
+  ],
+  "comparisons": [
+    {
+      "round": 12,
+      "experiment": "A0",
+      "oof_auc": 0.9481645063434377,
+      "output_dir": "outputs/s6e11_round10/C_digit_te",
+      "fit_seconds": null,
+      "fold1_auc": 0.9468987190803871,
+      "fold2_auc": 0.9495340986040264,
+      "fold3_auc": 0.9529017056849358,
+      "fold4_auc": 0.9490710912371346,
+      "fold5_auc": 0.942925784852049,
+      "reused": true,
+      "description": "Seed 42 feature screening versus F1"
+    },
+    {
+      "round": 12,
+      "experiment": "A1",
+      "oof_auc": 0.94828782907434,
+      "output_dir": "outputs/s6e11_round12/A1",
+      "fit_seconds": 128.81022569997003,
+      "fold1_auc": 0.9469632606318436,
+      "fold2_auc": 0.9493389365183256,
+      "fold3_auc": 0.9533268365062982,
+      "fold4_auc": 0.9491183266140942,
+      "fold5_auc": 0.9431075643059539,
+      "delta_auc": 0.0001233227309022089,
+      "bootstrap_mean": 0.00011952907977273986,
+      "ci_low": -0.00016649506187352004,
+      "ci_high": 0.00036897332305987907,
+      "passed": false,
+      "edge_pass": false,
+      "folds_improved": 4,
+      "fold_deltas": [
+        6.454155145640961e-05,
+        -0.0001951620857008063,
+        0.0004251308213624183,
+        4.7235376959609e-05,
+        0.00018177945390485117
+      ],
+      "bootstrap_seconds": 17.487369899987243,
+      "description": "Seed 42 feature screening versus F1"
+    },
+    {
+      "round": 12,
+      "experiment": "A2",
+      "oof_auc": 0.9488779874502454,
+      "output_dir": "outputs/s6e11_round12/A2",
+      "fit_seconds": 149.349459100049,
+      "fold1_auc": 0.9478154559250724,
+      "fold2_auc": 0.9502446706768286,
+      "fold3_auc": 0.9538148473647302,
+      "fold4_auc": 0.949563206682658,
+      "fold5_auc": 0.9433953173006153,
+      "delta_auc": 0.0007134811068076896,
+      "bootstrap_mean": 0.0007074059852807956,
+      "ci_low": 0.000317307713190923,
+      "ci_high": 0.0010959073712213552,
+      "passed": true,
+      "edge_pass": false,
+      "folds_improved": 5,
+      "fold_deltas": [
+        0.0009167368446852953,
+        0.0007105720728022291,
+        0.0009131416797943936,
+        0.0004921154455234111,
+        0.00046953244856628995
+      ],
+      "bootstrap_seconds": 17.303393800044432,
+      "description": "Seed 42 feature screening versus F1"
+    }
+  ],
+  "A2_vs_A1": {
+    "delta_auc": 0.0005901583759054807,
+    "bootstrap_mean": 0.0005878769055080557,
+    "ci_low": 0.0002721265041847554,
+    "ci_high": 0.0009209697035240882,
+    "passed": true,
+    "edge_pass": false,
+    "folds_improved": 5,
+    "fold_deltas": [
+      0.0008521952932288857,
+      0.0009057341585030354,
+      0.00048801085843197534,
+      0.00044488006856380213,
+      0.0002877529946614388
+    ],
+    "bootstrap_seconds": 17.532966700033285
+  }
+}

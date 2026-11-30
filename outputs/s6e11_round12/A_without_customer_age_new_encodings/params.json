@@ -1,0 +1,193 @@
+{
+  "model_params": {
+    "objective": "binary",
+    "metric": "auc",
+    "n_estimators": 4000,
+    "learning_rate": 0.02,
+    "num_leaves": 16,
+    "min_child_samples": 212,
+    "random_state": 42,
+    "deterministic": true,
+    "force_col_wise": true,
+    "n_jobs": 4,
+    "verbosity": -1,
+    "subsample_freq": 1,
+    "feature_fraction": 0.6005102484740245,
+    "bagging_fraction": 0.8976600433592264,
+    "lambda_l1": 3.2226217105625583e-06,
+    "lambda_l2": 3.1279038342273897
+  },
+  "features": [
+    "amount_usd",
+    "hours_since_last_txn",
+    "txn_count_last_24h",
+    "distance_from_home_km",
+    "card_age_months",
+    "customer_age",
+    "account_balance_usd",
+    "cvv_retry_count",
+    "velocity_score",
+    "time_of_day_hour",
+    "day_of_week",
+    "merchant_risk_score",
+    "prior_disputes",
+    "merchant_category",
+    "card_type",
+    "auth_method",
+    "channel",
+    "device_type",
+    "is_foreign_transaction",
+    "is_new_merchant",
+    "used_vpn",
+    "ip_country_mismatch",
+    "billing_shipping_mismatch",
+    "is_ai_generated_scam_attempt",
+    "hours_since_last_txn_frac_str_te",
+    "amount_usd_frac_str_te",
+    "hours_since_last_txn_exact_value_te",
+    "distance_from_home_km_frac_str_te",
+    "amount_usd_exact_value_te",
+    "account_balance_usd_exact_value_te",
+    "account_balance_usd_frac_str_te",
+    "merchant_risk_score_int_last_digit_te",
+    "hours_since_last_txn_last_digit_te",
+    "account_balance_usd_int_last_digit_te",
+    "amount_usd_int_last_digit_te",
+    "distance_from_home_km_exact_value_te",
+    "merchant_risk_score_exact_value_te",
+    "amount_usd_is_integer_valued_te",
+    "merchant_risk_score_str_len_te",
+    "hours_since_last_txn_is_integer_valued_te",
+    "velocity_score_int_last_digit_te",
+    "card_age_months_exact_value_te",
+    "account_balance_usd_first_digit_te",
+    "distance_from_home_km_last_digit_te",
+    "card_age_months_int_last_digit_te",
+    "distance_from_home_km_n_decimals_te",
+    "velocity_score_exact_value_te",
+    "account_balance_usd_n_decimals_te",
+    "hours_since_last_txn_first_digit_te"
+  ],
+  "selected": [
+    [
+      "hours_since_last_txn",
+      "frac_str"
+    ],
+    [
+      "amount_usd",
+      "frac_str"
+    ],
+    [
+      "hours_since_last_txn",
+      "exact_value"
+    ],
+    [
+      "distance_from_home_km",
+      "frac_str"
+    ],
+    [
+      "amount_usd",
+      "exact_value"
+    ],
+    [
+      "account_balance_usd",
+      "exact_value"
+    ],
+    [
+      "account_balance_usd",
+      "frac_str"
+    ],
+    [
+      "merchant_risk_score",
+      "int_last_digit"
+    ],
+    [
+      "hours_since_last_txn",
+      "last_digit"
+    ],
+    [
+      "account_balance_usd",
+      "int_last_digit"
+    ],
+    [
+      "amount_usd",
+      "int_last_digit"
+    ],
+    [
+      "distance_from_home_km",
+      "exact_value"
+    ],
+    [
+      "merchant_risk_score",
+      "exact_value"
+    ],
+    [
+      "amount_usd",
+      "is_integer_valued"
+    ],
+    [
+      "merchant_risk_score",
+      "str_len"
+    ],
+    [
+      "hours_since_last_txn",
+      "is_integer_valued"
+    ],
+    [
+      "velocity_score",
+      "int_last_digit"
+    ],
+    [
+      "card_age_months",
+      "exact_value"
+    ],
+    [
+      "account_balance_usd",
+      "first_digit"
+    ],
+    [
+      "distance_from_home_km",
+      "last_digit"
+    ],
+    [
+      "card_age_months",
+      "int_last_digit"
+    ],
+    [
+      "distance_from_home_km",
+      "n_decimals"
+    ],
+    [
+      "velocity_score",
+      "exact_value"
+    ],
+    [
+      "account_balance_usd",
+      "n_decimals"
+    ],
+    [
+      "hours_since_last_txn",
+      "first_digit"
+    ]
+  ],
+  "inner_folds": 5,
+  "inner_seed": 42,
+  "early_stopping_rounds": 100,
+  "smoothing": 10,
+  "categorical_features": [
+    "day_of_week",
+    "merchant_category",
+    "card_type",
+    "auth_method",
+    "channel",
+    "device_type"
+  ],
+  "native_frac_fields": [],
+  "native_unseen_category": null,
+  "bootstrap": {
+    "random_state": 42,
+    "replicates": 1000,
+    "stratified": true,
+    "paired": true
+  }
+}

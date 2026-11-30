@@ -25,10 +25,10 @@
 
 | 项目 | 内容 |
 |---|---|
-| 版本 | nested_weighted_blend |
-| OOF AUC | 0.947214 |
-| Public LB | 0.94744 |
-| 提交文件 | `outputs/s6e11_round4/nested_weighted_blend/submission.csv` |
+| 版本 | B3_new_cat_zone |
+| OOF AUC | 0.948439 |
+| Public LB | 0.94888 |
+| 提交文件 | `outputs/s6e11_round11/B3_new_cat_zone/submission.csv` |
 
 ### 本地冠军
 
@@ -36,9 +36,9 @@
 
 | 项目 | 内容 |
 |---|---|
-| 版本 | B3_new_cat_zone |
-| OOF AUC | 0.948439 |
-| 提交文件 | `outputs/s6e11_round11/B3_new_cat_zone/submission.csv` |
+| 版本 | C1_zone |
+| OOF AUC | 0.949300 |
+| 提交文件 | `outputs/s6e11_round12/C1_zone/submission.csv` |
 
 历史提交（多个文件同名 `submission.csv`，一律以完整路径区分）：
 
@@ -47,6 +47,7 @@
 | 2026-11-26 | LightGBM 基线 + CatBoost（700 轮）50/50 概率融合 | 0.946391 | 0.94681 | `outputs/rank_blend_diagnostics/probability_blend_submission.csv` |
 | 2026-11-30 | 调参 LightGBM + 补训 CatBoost（4,000 轮上限）50/50 概率融合 | 0.947037 | 0.94740 | `outputs/s6e11_followup/tuned_blend/submission.csv` |
 | 2026-11-30 | 调参 LightGBM + 补训 CatBoost 嵌套加权融合 | 0.947214 | 0.94744 | `outputs/s6e11_round4/nested_weighted_blend/submission.csv` |
+| 日期未提供 | B3_new_cat_zone · 五种子 F1 LightGBM 与新 CatBoost 嵌套融合 + zone | 0.948439 | 0.94888 | `outputs/s6e11_round11/B3_new_cat_zone/submission.csv` |
 
 ### 最终提交候选
 

@@ -1,0 +1,30 @@
+{
+  "selection": "A2",
+  "component_lightgbm": "B_lightgbm_five_seed",
+  "component_catboost": "outputs/s6e11_round11/B_catboost_new",
+  "catboost_seed": 42,
+  "grid": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "weights_lgb_by_fold": [
+    0.8,
+    0.8,
+    0.8,
+    0.8,
+    0.8
+  ],
+  "test_weight_lgb": 0.8,
+  "test_weight_catboost": 0.19999999999999996,
+  "zone_source": "round8",
+  "bootstrap": {
+    "random_state": 42,
+    "replicates": 1000,
+    "stratified": true,
+    "paired": true
+  }
+}
