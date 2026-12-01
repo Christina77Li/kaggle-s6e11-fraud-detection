@@ -68,7 +68,7 @@
 - 不修改分折文件 `outputs/lightgbm_baseline/folds.csv`。
 - 不在 prompt 没有要求时自行调参、加特征或换模型。
 - 不报告没有实际运行或没有核对过的数字，不推测结果。
-- 新建的目录和文件必须继承上级目录的权限，不要设置独立的访问控制。每轮结束前，对本轮新建的目录执行 `icacls <目录> /reset /T`，并确认结果中包含 Authenticated Users。
+- 新建的目录和文件必须继承上级目录的权限，不要设置独立的访问控制。权限检查适用于所有新建的目录和文件，包括 `outputs/`、`release/` 等目录及其中的文件，也包括被 `.gitignore` 排除、未纳入 Git 的目录和文件。每轮结束前，对本轮新建的目录执行 `icacls <目录> /reset /T`，并确认结果中包含 Authenticated Users。
 
 ---
 
