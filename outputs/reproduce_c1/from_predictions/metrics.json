@@ -1,0 +1,21 @@
+{
+  "mode": "from_predictions",
+  "oof_auc": 0.9493000225915212,
+  "fold_auc": [
+    0.9481839175279394,
+    0.9506867667105446,
+    0.9541530050617357,
+    0.9497467976235229,
+    0.944133664471078
+  ],
+  "oof": {
+    "exact": true,
+    "max_abs_difference": 0.0
+  },
+  "submission": {
+    "exact": true,
+    "max_abs_difference": 0.0
+  },
+  "test_zone_rows": 16730,
+  "elapsed_seconds": 3.185930699999517
+}

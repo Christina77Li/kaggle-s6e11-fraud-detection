@@ -37,10 +37,10 @@ def attributes(s):
     }
 
 
-def rates(codes, y, fit, size):
+def rates(codes, y, fit, size, smoothing=ALPHA):
     counts = np.bincount(codes[fit], minlength=size)
     positives = np.bincount(codes[fit], weights=y[fit], minlength=size)
-    return (positives + ALPHA * y[fit].mean()) / (counts + ALPHA)
+    return (positives + smoothing * y[fit].mean()) / (counts + smoothing)
 
 
 def logistic(x_fit, x_val, labels):
@@ -72,7 +72,12 @@ def conditional(codes, size, y, fold, logit):
 def fit_trees(name, chosen, train, test, raw, raw_test, y, fold, settings, *,
               output=OUT, native_fields=(), seed=42):
     x, xt = train[settings["features"]], test[settings["features"]]
-    cats = shared.read_json(BASE/"params.json")["categorical_features"]
+    cats = settings.get("categorical_features")
+    if cats is None:
+        cats = shared.read_json(BASE/"params.json")["categorical_features"]
+    inner_folds = settings.get("inner_folds", 5)
+    inner_seed = settings.get("inner_seed", 42)
+    smoothing = settings.get("smoothing", ALPHA)
     params = settings["model_params"] | {"random_state": seed}
     native_names = [f"{field}_frac_str_cat" for field in native_fields]
     native = {
@@ -90,13 +95,13 @@ def fit_trees(name, chosen, train, test, raw, raw_test, y, fold, settings, *,
         valid = fold==i
         fit_ids=np.flatnonzero(~valid)
         a,b,t=x.iloc[fit_ids].copy(),x.loc[valid].copy(),xt.copy()
-        inner=list(StratifiedKFold(n_splits=5,shuffle=True,random_state=42).split(fit_ids,y[fit_ids]))
+        inner=list(StratifiedKFold(n_splits=inner_folds,shuffle=True,random_state=inner_seed).split(fit_ids,y[fit_ids]))
         for (field,attr),(tr,te,k) in codes.items():
             col=f"{field}_{attr}_te"
             values=np.full(len(fit_ids),np.nan)
             for f,v in inner:
-                values[v]=rates(tr[fit_ids],y[fit_ids],f,k)[tr[fit_ids[v]]]
-            lookup=rates(tr,y,~valid,k)
+                values[v]=rates(tr[fit_ids],y[fit_ids],f,k,smoothing)[tr[fit_ids[v]]]
+            lookup=rates(tr,y,~valid,k,smoothing)
             require(np.isfinite(values).all(),"Incomplete five-fold inner encoding")
             a[col],b[col],t[col]=values,lookup[tr[valid]],lookup[te]
         for c in cats:
@@ -123,8 +128,8 @@ def fit_trees(name, chosen, train, test, raw, raw_test, y, fold, settings, *,
         print(name,i,details[-1],flush=True)
     pred=p,q,shared.score(y,p,fold)
     metrics=shared.save_predictions(output/name,pred,train.id,test.id,y,fold,dict(
-        model_params=params,features=a.columns.tolist(),selected=chosen,inner_folds=5,inner_seed=42,
-        early_stopping_rounds=settings["early_stopping_rounds"],smoothing=ALPHA,
+        model_params=params,features=a.columns.tolist(),selected=chosen,inner_folds=inner_folds,inner_seed=inner_seed,
+        early_stopping_rounds=settings["early_stopping_rounds"],smoothing=smoothing,
         categorical_features=cats+native_names,native_frac_fields=list(native_fields),
         native_unseen_category="__UNSEEN__" if native_fields else None),details)
     return pred,metrics

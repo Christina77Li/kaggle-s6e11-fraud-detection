@@ -128,10 +128,10 @@ def train_lgb(parts, selection):
     print("B five-seed LightGBM",value[2],flush=True)
 
 
-def train_cat(parts, selection):
+def train_cat(parts, selection, *, output=None, archived_config=None):
     tr,te,raw,raw_te,y,fold=parts
     base=shared.read_json(OLD_CAT/"params.json")
-    params=base["model_params"]
+    params=(archived_config or base)["model_params"]
     cats=base["categorical_features"][:]
     x,xt=tr[base["features"]].copy(),te[base["features"]].copy()
     for c in cats:
@@ -163,11 +163,12 @@ def train_cat(parts, selection):
         details.append(dict(best_iteration=best,fit_seconds=elapsed))
         print("B CatBoost",i,details[-1],flush=True)
     value=p,q,shared.score(y,p,fold)
-    path=OUT/"B_catboost_new"
+    path=(OUT if output is None else output)/"B_catboost_new"
     m=shared.save_predictions(path,value,*keys(parts),dict(model_params=params,features=x.columns.tolist(),
         categorical_features=cats,single_seed=params["random_seed"],native_frac_fields=selection["cat_frac_fields"]),details)
     shared.write_json(path/"metrics.json",m)
     print("B CatBoost OOF",value[2],flush=True)
+    return value,m
 
 
 def zone(frame):
