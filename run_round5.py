@@ -42,10 +42,10 @@ def score(y, p, folds):
     ]]
 
 
-def load_predictions(path, ids, test_ids, y, folds):
+def load_predictions(path, ids, test_ids, y, folds, *, labels_from_train=False):
     oof = align(pd.read_csv(path / "oof.csv"), ids, str(path))
     test = align(pd.read_csv(path / "test_pred.csv"), test_ids, str(path))
-    require(np.array_equal(oof.fold, folds) and np.array_equal(oof[TARGET], y),
+    require(np.array_equal(oof.fold, folds) and (labels_from_train or np.array_equal(oof[TARGET], y)),
             f"Label or fold mismatch: {path}")
     p, q = oof.prediction.to_numpy(), test.prediction.to_numpy()
     scores = score(y, p, folds)

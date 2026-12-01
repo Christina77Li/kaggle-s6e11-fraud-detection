@@ -1,5 +1,5 @@
-Waiting for PID 34924: D:\personalproject\kaggle-s6e11-fraud\outputs\catboost_4000\metrics.json
-Waiting for PID 27788: D:\personalproject\kaggle-s6e11-fraud\outputs\s6e11_followup\lightgbm_tuned\metrics.json
+Waiting for PID 34924: outputs/catboost_4000/metrics.json
+Waiting for PID 27788: outputs/s6e11_followup/lightgbm_tuned/metrics.json
 train: 699,960 rows, 26 columns; ['id', 'amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', 'merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt', 'is_fraud']
 test: 299,984 rows, 25 columns; ['id', 'amount_usd', 'hours_since_last_txn', 'txn_count_last_24h', 'distance_from_home_km', 'card_age_months', 'customer_age', 'account_balance_usd', 'cvv_retry_count', 'velocity_score', 'time_of_day_hour', 'day_of_week', 'merchant_risk_score', 'prior_disputes', 'merchant_category', 'card_type', 'auth_method', 'channel', 'device_type', 'is_foreign_transaction', 'is_new_merchant', 'used_vpn', 'ip_country_mismatch', 'billing_shipping_mismatch', 'is_ai_generated_scam_attempt']
 sample_submission: 299,984 rows, 2 columns; ['id', 'is_fraud']

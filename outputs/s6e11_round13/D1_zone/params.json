@@ -17,7 +17,7 @@
   "test_weight_lgb": 0.8200000000000001,
   "test_weight_catboost": 0.17999999999999994,
   "lightgbm": "A_lightgbm_five_seed",
-  "catboost": "D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round11/B_catboost_new",
+  "catboost": "outputs/s6e11_round11/B_catboost_new",
   "zone_source": "round8",
   "bootstrap": {
     "random_state": 42,

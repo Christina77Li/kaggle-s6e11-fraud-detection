@@ -6,7 +6,7 @@
 
 ## 1. 项目基本信息
 
-- 项目目录：`D:\personalproject\kaggle-s6e11-fraud`
+- 项目目录：`.`
 - Python 环境：`.\.venv\Scripts\python.exe`
 - 数据：`train.csv`（699,960 行）、`test.csv`（299,984 行）、`sample_submission.csv`
 - 目标列：`is_fraud`；行标识：`id`

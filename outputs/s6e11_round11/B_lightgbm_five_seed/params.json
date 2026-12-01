@@ -41,7 +41,7 @@
     ]
   ],
   "native_fields": [],
-  "seed42_source": "D:/personalproject/kaggle-s6e11-fraud/outputs/s6e11_round10/C_digit_te",
+  "seed42_source": "outputs/s6e11_round10/C_digit_te",
   "bootstrap": {
     "random_state": 42,
     "replicates": 1000,

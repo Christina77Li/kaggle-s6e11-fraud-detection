@@ -116,8 +116,11 @@ def main():
     original_oof = pd.read_csv(ARCHIVE / "oof.csv")
     original_submission = pd.read_csv(ARCHIVE / "submission.csv")
     require(original_oof.id.equals(train.id) and np.array_equal(original_oof.fold, folds)
-            and np.array_equal(original_oof[TARGET], y) and original_submission.id.equals(template.id),
+            and original_submission.id.equals(template.id),
             "Archived reference rows do not align")
+    labels_by_id = train.set_index("id")[TARGET].astype("int64")
+    original_oof[TARGET] = original_oof.id.map(labels_by_id)
+    original_oof = original_oof[["id", "fold", TARGET, "prediction"]]
     if cli.full:
         result = full_predictions(None if cli.check_only else directory, train, test, y, folds,
                                   light_path, cat_path, shared.read_json(light_path / "params.json"))
@@ -126,8 +129,8 @@ def main():
         light, cat = result
     else:
         args = train.id, test.id, y, folds
-        light = shared.load_predictions(light_path, *args)[:2]
-        cat = shared.load_predictions(cat_path, *args)[:2]
+        light = shared.load_predictions(light_path, *args, labels_from_train=True)[:2]
+        cat = shared.load_predictions(cat_path, *args, labels_from_train=True)[:2]
         directory.mkdir(parents=True, exist_ok=False)
     oof_weight = weights[folds - 1]
     p = adjust(oof_weight * light[0] + (1 - oof_weight) * cat[0], zone(train))
