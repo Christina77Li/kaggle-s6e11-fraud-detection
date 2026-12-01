@@ -94,7 +94,7 @@ def main():
     if cli.from_predictions:
         missing = [path for path in prediction_bundle_files(light_path, cat_path) if not path.is_file()]
         if missing:
-            print("请从 GitHub Releases 下载 c1_predictions.zip，解压到仓库根目录。", file=sys.stderr)
+            print("Download c1_predictions.zip from GitHub Releases and unzip it at the repository root.", file=sys.stderr)
             for path in missing:
                 print(f"  {path.relative_to(ROOT).as_posix()}", file=sys.stderr)
             return 2
