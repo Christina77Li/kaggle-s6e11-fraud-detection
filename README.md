@@ -208,7 +208,8 @@ Tested with Python 3.14 on Windows.
 pip install -r requirements.txt
 
 # Option 1: rebuild the submission from saved predictions (about 3 seconds)
-# First download c1_predictions.zip from Releases and unzip it at the repository root 【TODO: Release link】
+# First download c1_predictions.zip from Releases and unzip it at the repository root:
+# https://github.com/Christina77Li/kaggle-s6e11-fraud-detection/releases/download/v1.0/c1_predictions.zip
 python reproduce_c1.py --from-predictions
 
 # Option 2: retrain from scratch (about 1 hour: five-seed LightGBM ~12 min, CatBoost ~46 min)

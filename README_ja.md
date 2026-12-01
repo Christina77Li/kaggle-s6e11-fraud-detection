@@ -208,7 +208,8 @@ Windows 上の Python 3.14 で動作を確認しています。
 pip install -r requirements.txt
 
 # 方法 1：保存済みの予測から提出ファイルを再構築（約 3 秒）
-# 先に Releases から c1_predictions.zip をダウンロードし、リポジトリのルートで展開してください【TODO：Release のリンク】
+# 先に Releases から c1_predictions.zip をダウンロードし、リポジトリのルートで展開してください：
+# https://github.com/Christina77Li/kaggle-s6e11-fraud-detection/releases/download/v1.0/c1_predictions.zip
 python reproduce_c1.py --from-predictions
 
 # 方法 2：ゼロから再学習（約 1 時間：5 シードの LightGBM 約 12 分、CatBoost 約 46 分）

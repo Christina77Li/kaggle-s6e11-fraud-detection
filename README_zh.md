@@ -208,7 +208,8 @@ AUC 的提升到后期往往只有 0.0001 量级，和噪声一样大。所以�
 pip install -r requirements.txt
 
 # 方式一：用已保存的模型预测重建提交文件（约 3 秒）
-# 需要先从 Releases 下载 c1_predictions.zip，解压到仓库根目录【待补：Release 链接】
+# 需要先从 Releases 下载 c1_predictions.zip，解压到仓库根目录：
+# https://github.com/Christina77Li/kaggle-s6e11-fraud-detection/releases/download/v1.0/c1_predictions.zip
 python reproduce_c1.py --from-predictions
 
 # 方式二：从头重新训练（约 1 小时：五种子 LightGBM 约 12 分钟，CatBoost 约 46 分钟）
