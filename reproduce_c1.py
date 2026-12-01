@@ -1,6 +1,7 @@
 """Rebuild the archived round12 C1_zone submission without running experiments."""
 
 import argparse
+import sys
 from time import perf_counter
 
 import numpy as np
@@ -16,6 +17,14 @@ from train_lightgbm import DATA, OUTPUT as BASE, ROOT, TARGET, require, valid_pr
 
 ARCHIVE = BASE.parent / "s6e11_round12" / "C1_zone"
 OUTPUT = BASE.parent / "reproduce_c1"
+
+
+def prediction_bundle_files(light_path, cat_path):
+    return [
+        *(directory / name for directory in (light_path, cat_path) for name in ("oof.csv", "test_pred.csv")),
+        ARCHIVE / "oof.csv",
+        ARCHIVE / "submission.csv",
+    ]
 
 
 def full_predictions(directory, train, test, y, folds, light_path, cat_path, seeds_config):
@@ -79,10 +88,17 @@ def main():
     start = perf_counter()
     mode = "full" if cli.full else "from_predictions"
     directory = OUTPUT / mode
-    require(cli.check_only or not directory.exists(), f"Output already exists: {directory}")
     config = shared.read_json(ARCHIVE / "params.json")
     light_path = ARCHIVE.parent / config["component_lightgbm"]
     cat_path = ROOT / config["component_catboost"]
+    if cli.from_predictions:
+        missing = [path for path in prediction_bundle_files(light_path, cat_path) if not path.is_file()]
+        if missing:
+            print("请从 GitHub Releases 下载 c1_predictions.zip，解压到仓库根目录。", file=sys.stderr)
+            for path in missing:
+                print(f"  {path.relative_to(ROOT).as_posix()}", file=sys.stderr)
+            return 2
+    require(cli.check_only or not directory.exists(), f"Output already exists: {directory}")
     train, test, template = (pd.read_csv(DATA / f"{name}.csv") for name in ("train", "test", "sample_submission"))
     require(len(train) == 699960 and len(test) == len(template) == 299984
             and all(frame.id.is_unique and frame.id.notna().all() for frame in (train, test, template))
@@ -140,4 +156,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
